@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NexGen Waste Classifier Model</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-start:#0f172a;
+      --bg-end:#0f766e;
+      --accent:#facc15;
+      --accent-2:#fde047;
+      --text-light:#fefce8;
+      --text-dark:#1e293b;
+      --feature-bg:#ffffff;
+      --feature-hover:#e0f2fe;
+      --desc-bg:#f1f5f9;
+    }
+
+    *{box-sizing:border-box;}
+    html,body{height:100%; margin:0; font-family:'Inter',sans-serif; color:var(--text-light); background: linear-gradient(135deg,var(--bg-start),var(--bg-end)); overflow-x:hidden;}
+    header{position:absolute; top:10px; left:10px; z-index:10;}
+    /* Logo hover and glow effect */
+    /* Logo hover and glow effect */
+    header img {
+      height: 120px; /* default size */
+      transition: transform 0.3s ease; /* smooth resizing */
+    }
+
+    header img:hover {
+      transform: scale(1.1); /* slightly bigger on hover */
+    }
+
+
+    /* Hero Section */
+    .hero{min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; position:relative;}
+    .title{font-weight:900; font-size:clamp(2.6rem,8vw + .5rem,6rem); margin:0.5rem 0; background: linear-gradient(90deg, #fff, var(--accent-2), #fff); -webkit-background-clip: text; background-clip:text; color:transparent; animation: glitter 1.5s infinite linear; display:inline-block; background-size:200% auto;}
+    @keyframes glitter{0%{background-position:0% 50%;}100%{background-position:200% 50%;}}
+    .title span{display:inline-block; transition: transform 0.2s ease;}
+    .title span:hover{animation:bounceTitle 0.6s;}
+    @keyframes bounceTitle{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+
+    .button-group{margin-top:25px;}
+    .btn{padding:1rem 2rem; font-size:1.1rem; font-weight:700; border:none; border-radius:15px; background:var(--accent); color:var(--text-dark); cursor:pointer; animation: glow 2s infinite ease-in-out; transition:background 0.3s ease, transform 0.2s ease; text-decoration:none; display:inline-block; box-shadow:0 6px 15px rgba(0,0,0,0.2);}
+    .btn:hover{background:var(--accent-2); transform:scale(1.1); box-shadow:0 8px 20px rgba(0,0,0,0.3);}
+    @keyframes glow{0%{box-shadow:0 0 5px var(--accent),0 0 15px var(--accent),0 0 25px var(--accent);}50%{box-shadow:0 0 20px var(--accent-2),0 0 35px var(--accent-2),0 0 50px var(--accent-2);}100%{box-shadow:0 0 5px var(--accent),0 0 15px var(--accent),0 0 25px var(--accent);}}
+
+    /* Description Section */
+    section.description{background:var(--desc-bg); color:var(--text-dark); padding:80px 20px; text-align:center; border-radius:20px; margin:50px auto; max-width:1200px; box-shadow:0 10px 30px rgba(0,0,0,0.1);}
+    .description h2{font-size:2.4rem; font-weight:800; margin-bottom:1rem; color:#0f766e;}
+    .description p{max-width:900px; margin:0 auto 1.5rem; font-size:1.15rem; line-height:1.7; color:#1e293b;}
+    .features{display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:30px; margin-top:50px;}
+
+    /* Feature Cards */
+    .feature{background:var(--feature-bg); color:var(--text-dark); padding:35px 25px; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition:transform 0.3s ease, background 0.3s ease; cursor:pointer;}
+    .feature:hover{transform:translateY(-10px); background:var(--feature-hover);}
+    .feature h3{font-size:1.5rem; font-weight:800; margin-bottom:12px; color:#0f766e;}
+    .feature p{font-size:1rem; line-height:1.6; color:#334155;}
+
+    /* Feature Icons if any */
+    .feature svg{width:50px; height:50px; margin-bottom:15px; fill:#0f766e; transition: transform 0.4s ease;}
+    .feature:hover svg{animation:bounce 0.6s;}
+    @keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+
+    /* Popup Overlay */
+    .popup-overlay{
+      position: fixed;
+      top:0;
+      left:0;
+      width:100vw;
+      height:100vh;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(6px);
+      display:none;
+      justify-content: center;
+      align-items: center;
+      z-index:10000;
+    }
+    .popup{
+      background: rgba(15,23,42,0.95);
+      color: #fde047;
+      padding: 30px 35px;
+      border-radius: 20px;
+      max-width: 400px;
+      width: 90%;
+      text-align: center;
+      position: relative;
+      animation: bounceIn 0.5s ease forwards;
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+    .popup.hide{
+      animation: bounceOut 0.4s ease forwards;
+    }
+    .popup h3{margin:0 0 12px; font-size:1.6rem; color: var(--accent-2);}
+    .popup p{margin:0; font-size:1rem; line-height:1.6; color:#fefce8;}
+    .close-popup{
+      position:absolute;
+      top:10px;
+      right:15px;
+      font-size:1.6rem;
+      font-weight:bold;
+      color: var(--accent-2);
+      background:none;
+      border:none;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <img src="{{ logo_url }}" alt="Surana College Logo" >
+  </header>
+
+
+  <main class="hero">
+    <h1 class="title" id="site-title">
+      <span>N</span><span>e</span><span>x</span><span>G</span><span>e</span><span>n</span> 
+      <span>W</span><span>a</span><span>s</span><span>t</span><span>e</span> 
+      <span>C</span><span>l</span><span>a</span><span>s</span><span>s</span><span>i</span><span>f</span><span>i</span><span>e</span><span>r</span> 
+    </h1>
+    <div class="button-group">
+      <a href="#" class="btn" id="start-btn">Start Classifying</a>
+    </div>
+  </main>
+
+  <!-- Main Popup -->
+  <div class="popup-overlay" id="popup-overlay">
+    <div class="popup" id="popup">
+      <button class="close-popup" id="main-popup-close">&times;</button>
+      <h3>Classifier Started!</h3>
+      <p>Please check the console or wait for a while.</p>
+    </div>
+  </div>
+
+  <!-- Description Section -->
+  <section id="description" class="description">
+    <h2>About the Waste Classifier</h2>
+    <p>
+      The <strong>NexGen Waste Classifier</strong> is designed to make waste management smarter and more sustainable.
+      Using advanced machine learning models, it classifies everyday waste into categories such as recyclable, organic, and landfill.
+      This helps reduce contamination in recycling streams, encourages responsible disposal habits, and supports cleaner, greener communities.
+    </p>
+    <p>
+      Key features include real-time classification, high accuracy on diverse waste items, and an easy-to-use interface suitable for students, households, and municipalities.
+      The project is a step towards integrating AI in environmental conservation and creating awareness about sustainable waste practices.
+    </p>
+    <div class="features">
+      <div class="feature" data-category="Recyclable">
+        <h3>Recyclable</h3>
+        <p>Click to view description</p>
+      </div>
+      <div class="feature" data-category="Non-Recyclable">
+        <h3>Non-Recyclable</h3>
+        <p>Click to view description</p>
+      </div>
+      <div class="feature" data-category="E-Waste">
+        <h3>E-Waste</h3>
+        <p>Click to view description</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Popup -->
+  <div class="popup-overlay" id="feature-popup" style="display:none;">
+    <div class="popup">
+      <button class="close-popup" id="feature-popup-close">&times;</button>
+      <h3 id="popup-title"></h3>
+      <p id="popup-desc"></p>
+    </div>
+  </div>
+
+  <script>
+    // Feature descriptions
+    const featureData = {
+      "Recyclable": "Materials like plastic, paper, glass, and metal that can be recycled to reduce environmental impact.",
+      "Non-Recyclable": "Waste items that cannot be recycled and must go to landfill to prevent contamination of recycling streams.",
+      "E-Waste": "Electronic waste including batteries, mobile phones, chargers, and devices that require safe handling and disposal."
+    };
+
+    // Feature popup logic
+    const features = document.querySelectorAll('.feature');
+    const featurePopup = document.getElementById('feature-popup');
+    const featurePopupTitle = document.getElementById('popup-title');
+    const featurePopupDesc = document.getElementById('popup-desc');
+    const featurePopupClose = document.getElementById('feature-popup-close');
+
+    features.forEach(feature => {
+      feature.addEventListener('click', () => {
+        const category = feature.dataset.category;
+        featurePopupTitle.textContent = category;
+        featurePopupDesc.textContent = featureData[category];
+        featurePopup.style.display = "flex";
+      });
+    });
+
+    featurePopupClose.addEventListener('click', () => { featurePopup.style.display = "none"; });
+    window.addEventListener('click', (e) => { if(e.target === featurePopup) featurePopup.style.display="none"; });
+
+    // Start Classifying button logic
+    const startBtn = document.getElementById('start-btn');
+    const mainPopupOverlay = document.getElementById('popup-overlay');
+    const mainPopup = document.getElementById('popup');
+    const mainPopupClose = document.getElementById('main-popup-close');
+
+    startBtn.addEventListener('click', async (e) => {
+      e.preventDefault();
+      mainPopupOverlay.style.display = 'flex';
+      mainPopup.classList.remove('hide');
+      try { await fetch('/start'); } catch(err){ console.error(err); }
+    });
+
+    function closeMainPopup(){
+      mainPopup.classList.add('hide');
+      setTimeout(() => { mainPopupOverlay.style.display='none'; }, 400);
+    }
+
+    mainPopupClose.addEventListener('click', closeMainPopup);
+    window.addEventListener('click', (e) => { if(e.target === mainPopupOverlay) closeMainPopup(); });
+  </script>
+</body>
+</html>

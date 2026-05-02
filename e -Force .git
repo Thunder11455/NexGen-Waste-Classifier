@@ -1,0 +1,1235 @@
+[33mcommit d94ec5bfeba58376e44ab1197a92207337ffdd5a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: THUNDER <danishnawaz9442@gmail.com>
+Date:   Sun May 3 02:50:48 2026 +0530
+
+    Initial commit
+
+ README .txt                                        |    79 [32m+[m
+ __pycache__/copy.cpython-312.pyc                   |   Bin [31m0[m -> [32m20757[m bytes
+ app.py                                             |    27 [32m+[m
+ chanegs1/app.py                                    |    20 [32m+[m
+ chanegs1/app2.py                                   |    27 [32m+[m
+ chanegs1/front.html                                |   228 [32m+[m
+ chanegs1/front1.html                               |   184 [32m+[m
+ chanegs1/tera.py                                   |   170 [32m+[m
+ copy/copy.py                                       |   509 [32m+[m
+ copy/copy2.py                                      |   521 [32m+[m
+ copy/copyapp.py                                    |    20 [32m+[m
+ copy/copyapp2.py                                   |    20 [32m+[m
+ copy/copyindex.html                                |   263 [32m+[m
+ copy/index2.html                                   |   224 [32m+[m
+ copy/index3.html                                   |   189 [32m+[m
+ frame.jpg                                          |   Bin [31m0[m -> [32m104234[m bytes
+ live.py                                            |   370 [32m+[m
+ .../MarkupSafe-3.0.2.dist-info/INSTALLER           |     1 [32m+[m
+ .../MarkupSafe-3.0.2.dist-info/LICENSE.txt         |    28 [32m+[m
+ .../MarkupSafe-3.0.2.dist-info/METADATA            |    92 [32m+[m
+ .../MarkupSafe-3.0.2.dist-info/RECORD              |    14 [32m+[m
+ .../site-packages/MarkupSafe-3.0.2.dist-info/WHEEL |     5 [32m+[m
+ .../MarkupSafe-3.0.2.dist-info/top_level.txt       |     1 [32m+[m
+ live_env/Lib/site-packages/PIL/AvifImagePlugin.py  |   291 [32m+[m
+ live_env/Lib/site-packages/PIL/BdfFontFile.py      |   122 [32m+[m
+ live_env/Lib/site-packages/PIL/BlpImagePlugin.py   |   497 [32m+[m
+ live_env/Lib/site-packages/PIL/BmpImagePlugin.py   |   515 [32m+[m
+ .../Lib/site-packages/PIL/BufrStubImagePlugin.py   |    75 [32m+[m
+ live_env/Lib/site-packages/PIL/ContainerIO.py      |   173 [32m+[m
+ live_env/Lib/site-packages/PIL/CurImagePlugin.py   |    75 [32m+[m
+ live_env/Lib/site-packages/PIL/DcxImagePlugin.py   |    83 [32m+[m
+ live_env/Lib/site-packages/PIL/DdsImagePlugin.py   |   624 [32m+[m
+ live_env/Lib/site-packages/PIL/EpsImagePlugin.py   |   476 [32m+[m
+ live_env/Lib/site-packages/PIL/ExifTags.py         |   382 [32m+[m
+ live_env/Lib/site-packages/PIL/FitsImagePlugin.py  |   152 [32m+[m
+ live_env/Lib/site-packages/PIL/FliImagePlugin.py   |   178 [32m+[m
+ live_env/Lib/site-packages/PIL/FontFile.py         |   134 [32m+[m
+ live_env/Lib/site-packages/PIL/FpxImagePlugin.py   |   257 [32m+[m
+ live_env/Lib/site-packages/PIL/FtexImagePlugin.py  |   114 [32m+[m
+ live_env/Lib/site-packages/PIL/GbrImagePlugin.py   |   103 [32m+[m
+ live_env/Lib/site-packages/PIL/GdImageFile.py      |   102 [32m+[m
+ live_env/Lib/site-packages/PIL/GifImagePlugin.py   |  1213 [32m+[m
+ live_env/Lib/site-packages/PIL/GimpGradientFile.py |   149 [32m+[m
+ live_env/Lib/site-packages/PIL/GimpPaletteFile.py  |    72 [32m+[m
+ .../Lib/site-packages/PIL/GribStubImagePlugin.py   |    75 [32m+[m
+ .../Lib/site-packages/PIL/Hdf5StubImagePlugin.py   |    75 [32m+[m
+ live_env/Lib/site-packages/PIL/IcnsImagePlugin.py  |   411 [32m+[m
+ live_env/Lib/site-packages/PIL/IcoImagePlugin.py   |   381 [32m+[m
+ live_env/Lib/site-packages/PIL/ImImagePlugin.py    |   389 [32m+[m
+ live_env/Lib/site-packages/PIL/Image.py            |  4245 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageChops.py       |   311 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageCms.py         |  1123 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageColor.py       |   320 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageDraw.py        |  1232 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageDraw2.py       |   243 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageEnhance.py     |   113 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageFile.py        |   922 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageFilter.py      |   604 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageFont.py        |  1339 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageGrab.py        |   196 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageMath.py        |   368 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageMode.py        |    92 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageMorph.py       |   265 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageOps.py         |   745 [32m+[m
+ live_env/Lib/site-packages/PIL/ImagePalette.py     |   286 [32m+[m
+ live_env/Lib/site-packages/PIL/ImagePath.py        |    20 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageQt.py          |   220 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageSequence.py    |    86 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageShow.py        |   362 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageStat.py        |   160 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageTk.py          |   266 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageTransform.py   |   136 [32m+[m
+ live_env/Lib/site-packages/PIL/ImageWin.py         |   247 [32m+[m
+ live_env/Lib/site-packages/PIL/ImtImagePlugin.py   |   103 [32m+[m
+ live_env/Lib/site-packages/PIL/IptcImagePlugin.py  |   250 [32m+[m
+ .../Lib/site-packages/PIL/Jpeg2KImagePlugin.py     |   442 [32m+[m
+ live_env/Lib/site-packages/PIL/JpegImagePlugin.py  |   902 [32m+[m
+ live_env/Lib/site-packages/PIL/JpegPresets.py      |   242 [32m+[m
+ .../Lib/site-packages/PIL/McIdasImagePlugin.py     |    78 [32m+[m
+ live_env/Lib/site-packages/PIL/MicImagePlugin.py   |   102 [32m+[m
+ live_env/Lib/site-packages/PIL/MpegImagePlugin.py  |    84 [32m+[m
+ live_env/Lib/site-packages/PIL/MpoImagePlugin.py   |   202 [32m+[m
+ live_env/Lib/site-packages/PIL/MspImagePlugin.py   |   200 [32m+[m
+ live_env/Lib/site-packages/PIL/PSDraw.py           |   237 [32m+[m
+ live_env/Lib/site-packages/PIL/PaletteFile.py      |    54 [32m+[m
+ live_env/Lib/site-packages/PIL/PalmImagePlugin.py  |   217 [32m+[m
+ live_env/Lib/site-packages/PIL/PcdImagePlugin.py   |    64 [32m+[m
+ live_env/Lib/site-packages/PIL/PcfFontFile.py      |   254 [32m+[m
+ live_env/Lib/site-packages/PIL/PcxImagePlugin.py   |   228 [32m+[m
+ live_env/Lib/site-packages/PIL/PdfImagePlugin.py   |   311 [32m+[m
+ live_env/Lib/site-packages/PIL/PdfParser.py        |  1074 [32m+[m
+ live_env/Lib/site-packages/PIL/PixarImagePlugin.py |    72 [32m+[m
+ live_env/Lib/site-packages/PIL/PngImagePlugin.py   |  1551 [32m+[m
+ live_env/Lib/site-packages/PIL/PpmImagePlugin.py   |   375 [32m+[m
+ live_env/Lib/site-packages/PIL/PsdImagePlugin.py   |   333 [32m+[m
+ live_env/Lib/site-packages/PIL/QoiImagePlugin.py   |   234 [32m+[m
+ live_env/Lib/site-packages/PIL/SgiImagePlugin.py   |   231 [32m+[m
+ .../Lib/site-packages/PIL/SpiderImagePlugin.py     |   331 [32m+[m
+ live_env/Lib/site-packages/PIL/SunImagePlugin.py   |   145 [32m+[m
+ live_env/Lib/site-packages/PIL/TarIO.py            |    61 [32m+[m
+ live_env/Lib/site-packages/PIL/TgaImagePlugin.py   |   264 [32m+[m
+ live_env/Lib/site-packages/PIL/TiffImagePlugin.py  |  2339 [32m+[m
+ live_env/Lib/site-packages/PIL/TiffTags.py         |   562 [32m+[m
+ live_env/Lib/site-packages/PIL/WalImageFile.py     |   127 [32m+[m
+ live_env/Lib/site-packages/PIL/WebPImagePlugin.py  |   320 [32m+[m
+ live_env/Lib/site-packages/PIL/WmfImagePlugin.py   |   186 [32m+[m
+ .../Lib/site-packages/PIL/XVThumbImagePlugin.py    |    83 [32m+[m
+ live_env/Lib/site-packages/PIL/XbmImagePlugin.py   |    98 [32m+[m
+ live_env/Lib/site-packages/PIL/XpmImagePlugin.py   |   157 [32m+[m
+ live_env/Lib/site-packages/PIL/__init__.py         |    87 [32m+[m
+ live_env/Lib/site-packages/PIL/__main__.py         |     7 [32m+[m
+ .../__pycache__/AvifImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m11511[m bytes
+ .../PIL/__pycache__/BdfFontFile.cpython-312.pyc    |   Bin [31m0[m -> [32m4191[m bytes
+ .../PIL/__pycache__/BlpImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m24044[m bytes
+ .../PIL/__pycache__/BmpImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m17988[m bytes
+ .../BufrStubImagePlugin.cpython-312.pyc            |   Bin [31m0[m -> [32m2638[m bytes
+ .../PIL/__pycache__/ContainerIO.cpython-312.pyc    |   Bin [31m0[m -> [32m6988[m bytes
+ .../PIL/__pycache__/CurImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m2365[m bytes
+ .../PIL/__pycache__/DcxImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m2863[m bytes
+ .../PIL/__pycache__/DdsImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m24387[m bytes
+ .../PIL/__pycache__/EpsImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m15678[m bytes
+ .../PIL/__pycache__/ExifTags.cpython-312.pyc       |   Bin [31m0[m -> [32m11529[m bytes
+ .../__pycache__/FitsImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m6003[m bytes
+ .../PIL/__pycache__/FliImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m6939[m bytes
+ .../PIL/__pycache__/FontFile.cpython-312.pyc       |   Bin [31m0[m -> [32m4487[m bytes
+ .../PIL/__pycache__/FpxImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m7686[m bytes
+ .../__pycache__/FtexImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m5276[m bytes
+ .../PIL/__pycache__/GbrImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m3671[m bytes
+ .../PIL/__pycache__/GdImageFile.cpython-312.pyc    |   Bin [31m0[m -> [32m3386[m bytes
+ .../PIL/__pycache__/GifImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m45447[m bytes
+ .../__pycache__/GimpGradientFile.cpython-312.pyc   |   Bin [31m0[m -> [32m5445[m bytes
+ .../__pycache__/GimpPaletteFile.cpython-312.pyc    |   Bin [31m0[m -> [32m2686[m bytes
+ .../GribStubImagePlugin.cpython-312.pyc            |   Bin [31m0[m -> [32m2669[m bytes
+ .../Hdf5StubImagePlugin.cpython-312.pyc            |   Bin [31m0[m -> [32m2644[m bytes
+ .../__pycache__/IcnsImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m17327[m bytes
+ .../PIL/__pycache__/IcoImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m15269[m bytes
+ .../PIL/__pycache__/ImImagePlugin.cpython-312.pyc  |   Bin [31m0[m -> [32m13070[m bytes
+ .../PIL/__pycache__/Image.cpython-312.pyc          |   Bin [31m0[m -> [32m175458[m bytes
+ .../PIL/__pycache__/ImageChops.cpython-312.pyc     |   Bin [31m0[m -> [32m11208[m bytes
+ .../PIL/__pycache__/ImageCms.cpython-312.pyc       |   Bin [31m0[m -> [32m43696[m bytes
+ .../PIL/__pycache__/ImageColor.cpython-312.pyc     |   Bin [31m0[m -> [32m12454[m bytes
+ .../PIL/__pycache__/ImageDraw.cpython-312.pyc      |   Bin [31m0[m -> [32m43643[m bytes
+ .../PIL/__pycache__/ImageDraw2.cpython-312.pyc     |   Bin [31m0[m -> [32m9765[m bytes
+ .../PIL/__pycache__/ImageEnhance.cpython-312.pyc   |   Bin [31m0[m -> [32m5370[m bytes
+ .../PIL/__pycache__/ImageFile.cpython-312.pyc      |   Bin [31m0[m -> [32m35909[m bytes
+ .../PIL/__pycache__/ImageFilter.cpython-312.pyc    |   Bin [31m0[m -> [32m23116[m bytes
+ .../PIL/__pycache__/ImageFont.cpython-312.pyc      |   Bin [31m0[m -> [32m69147[m bytes
+ .../PIL/__pycache__/ImageGrab.cpython-312.pyc      |   Bin [31m0[m -> [32m6962[m bytes
+ .../PIL/__pycache__/ImageMath.cpython-312.pyc      |   Bin [31m0[m -> [32m16189[m bytes
+ .../PIL/__pycache__/ImageMode.cpython-312.pyc      |   Bin [31m0[m -> [32m2782[m bytes
+ .../PIL/__pycache__/ImageMorph.cpython-312.pyc     |   Bin [31m0[m -> [32m11344[m bytes
+ .../PIL/__pycache__/ImageOps.cpython-312.pyc       |   Bin [31m0[m -> [32m30287[m bytes
+ .../PIL/__pycache__/ImagePalette.cpython-312.pyc   |   Bin [31m0[m -> [32m12135[m bytes
+ .../PIL/__pycache__/ImagePath.cpython-312.pyc      |   Bin [31m0[m -> [32m318[m bytes
+ .../PIL/__pycache__/ImageQt.cpython-312.pyc        |   Bin [31m0[m -> [32m8516[m bytes
+ .../PIL/__pycache__/ImageSequence.cpython-312.pyc  |   Bin [31m0[m -> [32m3344[m bytes
+ .../PIL/__pycache__/ImageShow.cpython-312.pyc      |   Bin [31m0[m -> [32m13846[m bytes
+ .../PIL/__pycache__/ImageStat.cpython-312.pyc      |   Bin [31m0[m -> [32m7352[m bytes
+ .../PIL/__pycache__/ImageTk.cpython-312.pyc        |   Bin [31m0[m -> [32m9346[m bytes
+ .../PIL/__pycache__/ImageTransform.cpython-312.pyc |   Bin [31m0[m -> [32m5351[m bytes
+ .../PIL/__pycache__/ImageWin.cpython-312.pyc       |   Bin [31m0[m -> [32m11828[m bytes
+ .../PIL/__pycache__/ImtImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m2514[m bytes
+ .../__pycache__/IptcImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m8997[m bytes
+ .../__pycache__/Jpeg2KImagePlugin.cpython-312.pyc  |   Bin [31m0[m -> [32m18151[m bytes
+ .../__pycache__/JpegImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m34034[m bytes
+ .../PIL/__pycache__/JpegPresets.cpython-312.pyc    |   Bin [31m0[m -> [32m8097[m bytes
+ .../__pycache__/McIdasImagePlugin.cpython-312.pyc  |   Bin [31m0[m -> [32m2192[m bytes
+ .../PIL/__pycache__/MicImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m3636[m bytes
+ .../__pycache__/MpegImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m3594[m bytes
+ .../PIL/__pycache__/MpoImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m8752[m bytes
+ .../PIL/__pycache__/MspImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m5959[m bytes
+ .../PIL/__pycache__/PSDraw.cpython-312.pyc         |   Bin [31m0[m -> [32m7914[m bytes
+ .../PIL/__pycache__/PaletteFile.cpython-312.pyc    |   Bin [31m0[m -> [32m1900[m bytes
+ .../__pycache__/PalmImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m9135[m bytes
+ .../PIL/__pycache__/PcdImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m2027[m bytes
+ .../PIL/__pycache__/PcfFontFile.cpython-312.pyc    |   Bin [31m0[m -> [32m9919[m bytes
+ .../PIL/__pycache__/PcxImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m7317[m bytes
+ .../PIL/__pycache__/PdfImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m9766[m bytes
+ .../PIL/__pycache__/PdfParser.cpython-312.pyc      |   Bin [31m0[m -> [32m52780[m bytes
+ .../__pycache__/PixarImagePlugin.cpython-312.pyc   |   Bin [31m0[m -> [32m1932[m bytes
+ .../PIL/__pycache__/PngImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m62248[m bytes
+ .../PIL/__pycache__/PpmImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m14094[m bytes
+ .../PIL/__pycache__/PsdImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m11016[m bytes
+ .../PIL/__pycache__/QoiImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m11283[m bytes
+ .../PIL/__pycache__/SgiImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m7989[m bytes
+ .../__pycache__/SpiderImagePlugin.cpython-312.pyc  |   Bin [31m0[m -> [32m12439[m bytes
+ .../PIL/__pycache__/SunImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m3386[m bytes
+ .../PIL/__pycache__/TarIO.cpython-312.pyc          |   Bin [31m0[m -> [32m2011[m bytes
+ .../PIL/__pycache__/TgaImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m8062[m bytes
+ .../__pycache__/TiffImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m101537[m bytes
+ .../PIL/__pycache__/TiffTags.cpython-312.pyc       |   Bin [31m0[m -> [32m18792[m bytes
+ .../PIL/__pycache__/WalImageFile.cpython-312.pyc   |   Bin [31m0[m -> [32m4059[m bytes
+ .../__pycache__/WebPImagePlugin.cpython-312.pyc    |   Bin [31m0[m -> [32m13105[m bytes
+ .../PIL/__pycache__/WmfImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m6348[m bytes
+ .../__pycache__/XVThumbImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m2598[m bytes
+ .../PIL/__pycache__/XbmImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m4075[m bytes
+ .../PIL/__pycache__/XpmImagePlugin.cpython-312.pyc |   Bin [31m0[m -> [32m6119[m bytes
+ .../PIL/__pycache__/__init__.cpython-312.pyc       |   Bin [31m0[m -> [32m2014[m bytes
+ .../PIL/__pycache__/__main__.cpython-312.pyc       |   Bin [31m0[m -> [32m362[m bytes
+ .../PIL/__pycache__/_binary.cpython-312.pyc        |   Bin [31m0[m -> [32m3405[m bytes
+ .../PIL/__pycache__/_deprecate.cpython-312.pyc     |   Bin [31m0[m -> [32m2545[m bytes
+ .../__pycache__/_tkinter_finder.cpython-312.pyc    |   Bin [31m0[m -> [32m729[m bytes
+ .../PIL/__pycache__/_typing.cpython-312.pyc        |   Bin [31m0[m -> [32m2098[m bytes
+ .../PIL/__pycache__/_util.cpython-312.pyc          |   Bin [31m0[m -> [32m1514[m bytes
+ .../PIL/__pycache__/_version.cpython-312.pyc       |   Bin [31m0[m -> [32m234[m bytes
+ .../PIL/__pycache__/features.cpython-312.pyc       |   Bin [31m0[m -> [32m14189[m bytes
+ .../PIL/__pycache__/report.cpython-312.pyc         |   Bin [31m0[m -> [32m296[m bytes
+ .../site-packages/PIL/_avif.cp312-win_amd64.pyd    |   Bin [31m0[m -> [32m7833600[m bytes
+ live_env/Lib/site-packages/PIL/_avif.pyi           |     3 [32m+[m
+ live_env/Lib/site-packages/PIL/_binary.py          |   112 [32m+[m
+ live_env/Lib/site-packages/PIL/_deprecate.py       |    72 [32m+[m
+ .../site-packages/PIL/_imaging.cp312-win_amd64.pyd |   Bin [31m0[m -> [32m2491392[m bytes
+ live_env/Lib/site-packages/PIL/_imaging.pyi        |    31 [32m+[m
+ .../PIL/_imagingcms.cp312-win_amd64.pyd            |   Bin [31m0[m -> [32m266240[m bytes
+ live_env/Lib/site-packages/PIL/_imagingcms.pyi     |   143 [32m+[m
+ .../PIL/_imagingft.cp312-win_amd64.pyd             |   Bin [31m0[m -> [32m2011136[m bytes
+ live_env/Lib/site-packages/PIL/_imagingft.pyi      |    69 [32m+[m
+ .../PIL/_imagingmath.cp312-win_amd64.pyd           |   Bin [31m0[m -> [32m25088[m bytes
+ live_env/Lib/site-packages/PIL/_imagingmath.pyi    |     3 [32m+[m
+ .../PIL/_imagingmorph.cp312-win_amd64.pyd          |   Bin [31m0[m -> [32m13824[m bytes
+ live_env/Lib/site-packages/PIL/_imagingmorph.pyi   |     3 [32m+[m
+ .../PIL/_imagingtk.cp312-win_amd64.pyd             |   Bin [31m0[m -> [32m14848[m bytes
+ live_env/Lib/site-packages/PIL/_imagingtk.pyi      |     3 [32m+[m
+ live_env/Lib/site-packages/PIL/_tkinter_finder.py  |    20 [32m+[m
+ live_env/Lib/site-packages/PIL/_typing.py          |    54 [32m+[m
+ live_env/Lib/site-packages/PIL/_util.py            |    26 [32m+[m
+ live_env/Lib/site-packages/PIL/_version.py         |     4 [32m+[m
+ .../site-packages/PIL/_webp.cp312-win_amd64.pyd    |   Bin [31m0[m -> [32m409600[m bytes
+ live_env/Lib/site-packages/PIL/_webp.pyi           |     3 [32m+[m
+ live_env/Lib/site-packages/PIL/features.py         |   361 [32m+[m
+ live_env/Lib/site-packages/PIL/py.typed            |     0
+ live_env/Lib/site-packages/PIL/report.py           |     5 [32m+[m
+ .../site-packages/PyYAML-6.0.2.dist-info/INSTALLER |     1 [32m+[m
+ .../site-packages/PyYAML-6.0.2.dist-info/LICENSE   |    20 [32m+[m
+ .../site-packages/PyYAML-6.0.2.dist-info/METADATA  |    46 [32m+[m
+ .../site-packages/PyYAML-6.0.2.dist-info/RECORD    |    43 [32m+[m
+ .../Lib/site-packages/PyYAML-6.0.2.dist-info/WHEEL |     5 [32m+[m
+ .../PyYAML-6.0.2.dist-info/top_level.txt           |     2 [32m+[m
+ .../__pycache__/isympy.cpython-312.pyc             |   Bin [31m0[m -> [32m11012[m bytes
+ .../__pycache__/pylab.cpython-312.pyc              |   Bin [31m0[m -> [32m286[m bytes
+ .../site-packages/__pycache__/six.cpython-312.pyc  |   Bin [31m0[m -> [32m41382[m bytes
+ .../__pycache__/threadpoolctl.cpython-312.pyc      |   Bin [31m0[m -> [32m58594[m bytes
+ .../__pycache__/typing_extensions.cpython-312.pyc  |   Bin [31m0[m -> [32m162145[m bytes
+ .../Lib/site-packages/_distutils_hack/__init__.py  |   239 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m10577[m bytes
+ .../__pycache__/override.cpython-312.pyc           |   Bin [31m0[m -> [32m268[m bytes
+ .../Lib/site-packages/_distutils_hack/override.py  |     1 [32m+[m
+ live_env/Lib/site-packages/_yaml/__init__.py       |    33 [32m+[m
+ .../_yaml/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m839[m bytes
+ .../annotated_doc-0.0.4.dist-info/INSTALLER        |     1 [32m+[m
+ .../annotated_doc-0.0.4.dist-info/METADATA         |   145 [32m+[m
+ .../annotated_doc-0.0.4.dist-info/RECORD           |    11 [32m+[m
+ .../annotated_doc-0.0.4.dist-info/WHEEL            |     4 [32m+[m
+ .../annotated_doc-0.0.4.dist-info/entry_points.txt |     4 [32m+[m
+ .../annotated_doc-0.0.4.dist-info/licenses/LICENSE |    21 [32m+[m
+ .../Lib/site-packages/annotated_doc/__init__.py    |     3 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m229[m bytes
+ .../annotated_doc/__pycache__/main.cpython-312.pyc |   Bin [31m0[m -> [32m1877[m bytes
+ live_env/Lib/site-packages/annotated_doc/main.py   |    36 [32m+[m
+ live_env/Lib/site-packages/annotated_doc/py.typed  |     0
+ .../site-packages/anyio-4.13.0.dist-info/INSTALLER |     1 [32m+[m
+ .../site-packages/anyio-4.13.0.dist-info/METADATA  |   105 [32m+[m
+ .../site-packages/anyio-4.13.0.dist-info/RECORD    |    92 [32m+[m
+ .../Lib/site-packages/anyio-4.13.0.dist-info/WHEEL |     5 [32m+[m
+ .../anyio-4.13.0.dist-info/entry_points.txt        |     2 [32m+[m
+ .../anyio-4.13.0.dist-info/licenses/LICENSE        |    20 [32m+[m
+ .../anyio-4.13.0.dist-info/top_level.txt           |     1 [32m+[m
+ live_env/Lib/site-packages/anyio/__init__.py       |   111 [32m+[m
+ .../anyio/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m4606[m bytes
+ .../anyio/__pycache__/from_thread.cpython-312.pyc  |   Bin [31m0[m -> [32m25844[m bytes
+ .../anyio/__pycache__/functools.cpython-312.pyc    |   Bin [31m0[m -> [32m16572[m bytes
+ .../anyio/__pycache__/lowlevel.cpython-312.pyc     |   Bin [31m0[m -> [32m7972[m bytes
+ .../__pycache__/pytest_plugin.cpython-312.pyc      |   Bin [31m0[m -> [32m16795[m bytes
+ .../__pycache__/to_interpreter.cpython-312.pyc     |   Bin [31m0[m -> [32m10329[m bytes
+ .../anyio/__pycache__/to_process.cpython-312.pyc   |   Bin [31m0[m -> [32m11998[m bytes
+ .../anyio/__pycache__/to_thread.cpython-312.pyc    |   Bin [31m0[m -> [32m3181[m bytes
+ .../Lib/site-packages/anyio/_backends/__init__.py  |     0
+ .../_backends/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m167[m bytes
+ .../_backends/__pycache__/_asyncio.cpython-312.pyc |   Bin [31m0[m -> [32m138925[m bytes
+ .../_backends/__pycache__/_trio.cpython-312.pyc    |   Bin [31m0[m -> [32m71621[m bytes
+ .../Lib/site-packages/anyio/_backends/_asyncio.py  |  2996 [32m+[m
+ .../Lib/site-packages/anyio/_backends/_trio.py     |  1343 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/__init__.py |     0
+ .../_core/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m163[m bytes
+ .../_asyncio_selector_thread.cpython-312.pyc       |   Bin [31m0[m -> [32m8391[m bytes
+ .../__pycache__/_contextmanagers.cpython-312.pyc   |   Bin [31m0[m -> [32m8957[m bytes
+ .../_core/__pycache__/_eventloop.cpython-312.pyc   |   Bin [31m0[m -> [32m8162[m bytes
+ .../_core/__pycache__/_exceptions.cpython-312.pyc  |   Bin [31m0[m -> [32m7405[m bytes
+ .../_core/__pycache__/_fileio.cpython-312.pyc      |   Bin [31m0[m -> [32m43279[m bytes
+ .../_core/__pycache__/_resources.cpython-312.pyc   |   Bin [31m0[m -> [32m916[m bytes
+ .../_core/__pycache__/_signals.cpython-312.pyc     |   Bin [31m0[m -> [32m1359[m bytes
+ .../_core/__pycache__/_sockets.cpython-312.pyc     |   Bin [31m0[m -> [32m40615[m bytes
+ .../_core/__pycache__/_streams.cpython-312.pyc     |   Bin [31m0[m -> [32m2312[m bytes
+ .../__pycache__/_subprocesses.cpython-312.pyc      |   Bin [31m0[m -> [32m9463[m bytes
+ .../__pycache__/_synchronization.cpython-312.pyc   |   Bin [31m0[m -> [32m33099[m bytes
+ .../anyio/_core/__pycache__/_tasks.cpython-312.pyc |   Bin [31m0[m -> [32m7667[m bytes
+ .../_core/__pycache__/_tempfile.cpython-312.pyc    |   Bin [31m0[m -> [32m28023[m bytes
+ .../_core/__pycache__/_testing.cpython-312.pyc     |   Bin [31m0[m -> [32m3765[m bytes
+ .../_core/__pycache__/_typedattr.cpython-312.pyc   |   Bin [31m0[m -> [32m3813[m bytes
+ .../anyio/_core/_asyncio_selector_thread.py        |   167 [32m+[m
+ .../site-packages/anyio/_core/_contextmanagers.py  |   200 [32m+[m
+ .../Lib/site-packages/anyio/_core/_eventloop.py    |   234 [32m+[m
+ .../Lib/site-packages/anyio/_core/_exceptions.py   |   156 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_fileio.py  |   799 [32m+[m
+ .../Lib/site-packages/anyio/_core/_resources.py    |    18 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_signals.py |    29 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_sockets.py |  1003 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_streams.py |    52 [32m+[m
+ .../Lib/site-packages/anyio/_core/_subprocesses.py |   196 [32m+[m
+ .../site-packages/anyio/_core/_synchronization.py  |   757 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_tasks.py   |   173 [32m+[m
+ .../Lib/site-packages/anyio/_core/_tempfile.py     |   613 [32m+[m
+ live_env/Lib/site-packages/anyio/_core/_testing.py |    82 [32m+[m
+ .../Lib/site-packages/anyio/_core/_typedattr.py    |    81 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/__init__.py   |    58 [32m+[m
+ .../anyio/abc/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m2343[m bytes
+ .../abc/__pycache__/_eventloop.cpython-312.pyc     |   Bin [31m0[m -> [32m16508[m bytes
+ .../abc/__pycache__/_resources.cpython-312.pyc     |   Bin [31m0[m -> [32m1610[m bytes
+ .../anyio/abc/__pycache__/_sockets.cpython-312.pyc |   Bin [31m0[m -> [32m18267[m bytes
+ .../anyio/abc/__pycache__/_streams.cpython-312.pyc |   Bin [31m0[m -> [32m9644[m bytes
+ .../abc/__pycache__/_subprocesses.cpython-312.pyc  |   Bin [31m0[m -> [32m3218[m bytes
+ .../anyio/abc/__pycache__/_tasks.cpython-312.pyc   |   Bin [31m0[m -> [32m5117[m bytes
+ .../anyio/abc/__pycache__/_testing.cpython-312.pyc |   Bin [31m0[m -> [32m2813[m bytes
+ live_env/Lib/site-packages/anyio/abc/_eventloop.py |   409 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/_resources.py |    33 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/_sockets.py   |   399 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/_streams.py   |   233 [32m+[m
+ .../Lib/site-packages/anyio/abc/_subprocesses.py   |    79 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/_tasks.py     |   117 [32m+[m
+ live_env/Lib/site-packages/anyio/abc/_testing.py   |    65 [32m+[m
+ live_env/Lib/site-packages/anyio/from_thread.py    |   578 [32m+[m
+ live_env/Lib/site-packages/anyio/functools.py      |   409 [32m+[m
+ live_env/Lib/site-packages/anyio/lowlevel.py       |   196 [32m+[m
+ live_env/Lib/site-packages/anyio/py.typed          |     0
+ live_env/Lib/site-packages/anyio/pytest_plugin.py  |   363 [32m+[m
+ .../Lib/site-packages/anyio/streams/__init__.py    |     0
+ .../streams/__pycache__/__init__.cpython-312.pyc   |   Bin [31m0[m -> [32m165[m bytes
+ .../streams/__pycache__/buffered.cpython-312.pyc   |   Bin [31m0[m -> [32m9044[m bytes
+ .../anyio/streams/__pycache__/file.cpython-312.pyc |   Bin [31m0[m -> [32m7442[m bytes
+ .../streams/__pycache__/memory.cpython-312.pyc     |   Bin [31m0[m -> [32m14996[m bytes
+ .../streams/__pycache__/stapled.cpython-312.pyc    |   Bin [31m0[m -> [32m7565[m bytes
+ .../anyio/streams/__pycache__/text.cpython-312.pyc |   Bin [31m0[m -> [32m9311[m bytes
+ .../anyio/streams/__pycache__/tls.cpython-312.pyc  |   Bin [31m0[m -> [32m20132[m bytes
+ .../Lib/site-packages/anyio/streams/buffered.py    |   188 [32m+[m
+ live_env/Lib/site-packages/anyio/streams/file.py   |   154 [32m+[m
+ live_env/Lib/site-packages/anyio/streams/memory.py |   325 [32m+[m
+ .../Lib/site-packages/anyio/streams/stapled.py     |   147 [32m+[m
+ live_env/Lib/site-packages/anyio/streams/text.py   |   176 [32m+[m
+ live_env/Lib/site-packages/anyio/streams/tls.py    |   421 [32m+[m
+ live_env/Lib/site-packages/anyio/to_interpreter.py |   246 [32m+[m
+ live_env/Lib/site-packages/anyio/to_process.py     |   266 [32m+[m
+ live_env/Lib/site-packages/anyio/to_thread.py      |    78 [32m+[m
+ .../certifi-2025.7.14.dist-info/INSTALLER          |     1 [32m+[m
+ .../certifi-2025.7.14.dist-info/METADATA           |    77 [32m+[m
+ .../certifi-2025.7.14.dist-info/RECORD             |    14 [32m+[m
+ .../certifi-2025.7.14.dist-info/WHEEL              |     5 [32m+[m
+ .../certifi-2025.7.14.dist-info/licenses/LICENSE   |    20 [32m+[m
+ .../certifi-2025.7.14.dist-info/top_level.txt      |     1 [32m+[m
+ live_env/Lib/site-packages/certifi/__init__.py     |     4 [32m+[m
+ live_env/Lib/site-packages/certifi/__main__.py     |    12 [32m+[m
+ .../certifi/__pycache__/__init__.cpython-312.pyc   |   Bin [31m0[m -> [32m286[m bytes
+ .../certifi/__pycache__/__main__.cpython-312.pyc   |   Bin [31m0[m -> [32m601[m bytes
+ .../certifi/__pycache__/core.cpython-312.pyc       |   Bin [31m0[m -> [32m2033[m bytes
+ live_env/Lib/site-packages/certifi/cacert.pem      |  4778 [32m+[m
+ live_env/Lib/site-packages/certifi/core.py         |    83 [32m+[m
+ live_env/Lib/site-packages/certifi/py.typed        |     0
+ .../charset_normalizer-3.4.2.dist-info/INSTALLER   |     1 [32m+[m
+ .../charset_normalizer-3.4.2.dist-info/METADATA    |   731 [32m+[m
+ .../charset_normalizer-3.4.2.dist-info/RECORD      |    35 [32m+[m
+ .../charset_normalizer-3.4.2.dist-info/WHEEL       |     5 [32m+[m
+ .../entry_points.txt                               |     2 [32m+[m
+ .../licenses/LICENSE                               |    21 [32m+[m
+ .../top_level.txt                                  |     1 [32m+[m
+ .../site-packages/charset_normalizer/__init__.py   |    48 [32m+[m
+ .../site-packages/charset_normalizer/__main__.py   |     6 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m1752[m bytes
+ .../__pycache__/__main__.cpython-312.pyc           |   Bin [31m0[m -> [32m327[m bytes
+ .../__pycache__/api.cpython-312.pyc                |   Bin [31m0[m -> [32m18141[m bytes
+ .../__pycache__/cd.cpython-312.pyc                 |   Bin [31m0[m -> [32m13268[m bytes
+ .../__pycache__/constant.cpython-312.pyc           |   Bin [31m0[m -> [32m40782[m bytes
+ .../__pycache__/legacy.cpython-312.pyc             |   Bin [31m0[m -> [32m2752[m bytes
+ .../__pycache__/md.cpython-312.pyc                 |   Bin [31m0[m -> [32m24319[m bytes
+ .../__pycache__/models.cpython-312.pyc             |   Bin [31m0[m -> [32m17099[m bytes
+ .../__pycache__/utils.cpython-312.pyc              |   Bin [31m0[m -> [32m13728[m bytes
+ .../__pycache__/version.cpython-312.pyc            |   Bin [31m0[m -> [32m354[m bytes
+ .../Lib/site-packages/charset_normalizer/api.py    |   668 [32m+[m
+ .../Lib/site-packages/charset_normalizer/cd.py     |   395 [32m+[m
+ .../charset_normalizer/cli/__init__.py             |     8 [32m+[m
+ .../charset_normalizer/cli/__main__.py             |   381 [32m+[m
+ .../cli/__pycache__/__init__.cpython-312.pyc       |   Bin [31m0[m -> [32m315[m bytes
+ .../cli/__pycache__/__main__.cpython-312.pyc       |   Bin [31m0[m -> [32m14376[m bytes
+ .../site-packages/charset_normalizer/constant.py   |  2015 [32m+[m
+ .../Lib/site-packages/charset_normalizer/legacy.py |    64 [32m+[m
+ .../charset_normalizer/md.cp312-win_amd64.pyd      |   Bin [31m0[m -> [32m10752[m bytes
+ .../Lib/site-packages/charset_normalizer/md.py     |   635 [32m+[m
+ .../md__mypyc.cp312-win_amd64.pyd                  |   Bin [31m0[m -> [32m125952[m bytes
+ .../Lib/site-packages/charset_normalizer/models.py |   360 [32m+[m
+ .../Lib/site-packages/charset_normalizer/py.typed  |     0
+ .../Lib/site-packages/charset_normalizer/utils.py  |   414 [32m+[m
+ .../site-packages/charset_normalizer/version.py    |     8 [32m+[m
+ .../site-packages/click-8.3.3.dist-info/INSTALLER  |     1 [32m+[m
+ .../site-packages/click-8.3.3.dist-info/METADATA   |    84 [32m+[m
+ .../Lib/site-packages/click-8.3.3.dist-info/RECORD |    40 [32m+[m
+ .../Lib/site-packages/click-8.3.3.dist-info/WHEEL  |     4 [32m+[m
+ .../click-8.3.3.dist-info/licenses/LICENSE.txt     |    28 [32m+[m
+ live_env/Lib/site-packages/click/__init__.py       |   124 [32m+[m
+ .../click/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m4082[m bytes
+ .../click/__pycache__/_compat.cpython-312.pyc      |   Bin [31m0[m -> [32m24165[m bytes
+ .../click/__pycache__/_termui_impl.cpython-312.pyc |   Bin [31m0[m -> [32m32015[m bytes
+ .../click/__pycache__/_textwrap.cpython-312.pyc    |   Bin [31m0[m -> [32m2396[m bytes
+ .../click/__pycache__/_utils.cpython-312.pyc       |   Bin [31m0[m -> [32m1171[m bytes
+ .../click/__pycache__/_winconsole.cpython-312.pyc  |   Bin [31m0[m -> [32m11738[m bytes
+ .../click/__pycache__/core.cpython-312.pyc         |   Bin [31m0[m -> [32m136888[m bytes
+ .../click/__pycache__/decorators.cpython-312.pyc   |   Bin [31m0[m -> [32m22099[m bytes
+ .../click/__pycache__/exceptions.cpython-312.pyc   |   Bin [31m0[m -> [32m14747[m bytes
+ .../click/__pycache__/formatting.cpython-312.pyc   |   Bin [31m0[m -> [32m13643[m bytes
+ .../click/__pycache__/globals.cpython-312.pyc      |   Bin [31m0[m -> [32m2936[m bytes
+ .../click/__pycache__/parser.cpython-312.pyc       |   Bin [31m0[m -> [32m20410[m bytes
+ .../__pycache__/shell_completion.cpython-312.pyc   |   Bin [31m0[m -> [32m23305[m bytes
+ .../click/__pycache__/termui.cpython-312.pyc       |   Bin [31m0[m -> [32m35002[m bytes
+ .../click/__pycache__/testing.cpython-312.pyc      |   Bin [31m0[m -> [32m30904[m bytes
+ .../click/__pycache__/types.cpython-312.pyc        |   Bin [31m0[m -> [32m50009[m bytes
+ .../click/__pycache__/utils.cpython-312.pyc        |   Bin [31m0[m -> [32m24875[m bytes
+ live_env/Lib/site-packages/click/_compat.py        |   622 [32m+[m
+ live_env/Lib/site-packages/click/_termui_impl.py   |   870 [32m+[m
+ live_env/Lib/site-packages/click/_textwrap.py      |    51 [32m+[m
+ live_env/Lib/site-packages/click/_utils.py         |    36 [32m+[m
+ live_env/Lib/site-packages/click/_winconsole.py    |   296 [32m+[m
+ live_env/Lib/site-packages/click/core.py           |  3476 [32m+[m
+ live_env/Lib/site-packages/click/decorators.py     |   551 [32m+[m
+ live_env/Lib/site-packages/click/exceptions.py     |   308 [32m+[m
+ live_env/Lib/site-packages/click/formatting.py     |   301 [32m+[m
+ live_env/Lib/site-packages/click/globals.py        |    67 [32m+[m
+ live_env/Lib/site-packages/click/parser.py         |   532 [32m+[m
+ live_env/Lib/site-packages/click/py.typed          |     0
+ .../Lib/site-packages/click/shell_completion.py    |   667 [32m+[m
+ live_env/Lib/site-packages/click/termui.py         |   891 [32m+[m
+ live_env/Lib/site-packages/click/testing.py        |   669 [32m+[m
+ live_env/Lib/site-packages/click/types.py          |  1209 [32m+[m
+ live_env/Lib/site-packages/click/utils.py          |   630 [32m+[m
+ .../colorama-0.4.6.dist-info/INSTALLER             |     1 [32m+[m
+ .../colorama-0.4.6.dist-info/METADATA              |   441 [32m+[m
+ .../site-packages/colorama-0.4.6.dist-info/RECORD  |    31 [32m+[m
+ .../site-packages/colorama-0.4.6.dist-info/WHEEL   |     5 [32m+[m
+ .../colorama-0.4.6.dist-info/licenses/LICENSE.txt  |    27 [32m+[m
+ live_env/Lib/site-packages/colorama/__init__.py    |     7 [32m+[m
+ .../colorama/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m460[m bytes
+ .../colorama/__pycache__/ansi.cpython-312.pyc      |   Bin [31m0[m -> [32m3918[m bytes
+ .../__pycache__/ansitowin32.cpython-312.pyc        |   Bin [31m0[m -> [32m16389[m bytes
+ .../__pycache__/initialise.cpython-312.pyc         |   Bin [31m0[m -> [32m3518[m bytes
+ .../colorama/__pycache__/win32.cpython-312.pyc     |   Bin [31m0[m -> [32m8094[m bytes
+ .../colorama/__pycache__/winterm.cpython-312.pyc   |   Bin [31m0[m -> [32m9056[m bytes
+ live_env/Lib/site-packages/colorama/ansi.py        |   102 [32m+[m
+ live_env/Lib/site-packages/colorama/ansitowin32.py |   277 [32m+[m
+ live_env/Lib/site-packages/colorama/initialise.py  |   121 [32m+[m
+ .../Lib/site-packages/colorama/tests/__init__.py   |     1 [32m+[m
+ .../tests/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m166[m bytes
+ .../tests/__pycache__/ansi_test.cpython-312.pyc    |   Bin [31m0[m -> [32m5435[m bytes
+ .../__pycache__/ansitowin32_test.cpython-312.pyc   |   Bin [31m0[m -> [32m18071[m bytes
+ .../__pycache__/initialise_test.cpython-312.pyc    |   Bin [31m0[m -> [32m11716[m bytes
+ .../tests/__pycache__/isatty_test.cpython-312.pyc  |   Bin [31m0[m -> [32m4872[m bytes
+ .../tests/__pycache__/utils.cpython-312.pyc        |   Bin [31m0[m -> [32m2456[m bytes
+ .../tests/__pycache__/winterm_test.cpython-312.pyc |   Bin [31m0[m -> [32m6580[m bytes
+ .../Lib/site-packages/colorama/tests/ansi_test.py  |    76 [32m+[m
+ .../colorama/tests/ansitowin32_test.py             |   294 [32m+[m
+ .../colorama/tests/initialise_test.py              |   189 [32m+[m
+ .../site-packages/colorama/tests/isatty_test.py    |    57 [32m+[m
+ live_env/Lib/site-packages/colorama/tests/utils.py |    49 [32m+[m
+ .../site-packages/colorama/tests/winterm_test.py   |   131 [32m+[m
+ live_env/Lib/site-packages/colorama/win32.py       |   180 [32m+[m
+ live_env/Lib/site-packages/colorama/winterm.py     |   195 [32m+[m
+ .../contourpy-1.3.2.dist-info/INSTALLER            |     1 [32m+[m
+ .../contourpy-1.3.2.dist-info/LICENSE              |    29 [32m+[m
+ .../contourpy-1.3.2.dist-info/METADATA             |    94 [32m+[m
+ .../site-packages/contourpy-1.3.2.dist-info/RECORD |    43 [32m+[m
+ .../site-packages/contourpy-1.3.2.dist-info/WHEEL  |     4 [32m+[m
+ live_env/Lib/site-packages/contourpy/__init__.py   |   285 [32m+[m
+ .../contourpy/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m12809[m bytes
+ .../contourpy/__pycache__/_version.cpython-312.pyc |   Bin [31m0[m -> [32m187[m bytes
+ .../contourpy/__pycache__/array.cpython-312.pyc    |   Bin [31m0[m -> [32m12636[m bytes
+ .../contourpy/__pycache__/chunk.cpython-312.pyc    |   Bin [31m0[m -> [32m3674[m bytes
+ .../contourpy/__pycache__/convert.cpython-312.pyc  |   Bin [31m0[m -> [32m26595[m bytes
+ .../contourpy/__pycache__/dechunk.cpython-312.pyc  |   Bin [31m0[m -> [32m8214[m bytes
+ .../__pycache__/enum_util.cpython-312.pyc          |   Bin [31m0[m -> [32m2077[m bytes
+ .../__pycache__/typecheck.cpython-312.pyc          |   Bin [31m0[m -> [32m11577[m bytes
+ .../contourpy/__pycache__/types.cpython-312.pyc    |   Bin [31m0[m -> [32m464[m bytes
+ .../contourpy/_contourpy.cp312-win_amd64.lib       |   Bin [31m0[m -> [32m2068[m bytes
+ .../contourpy/_contourpy.cp312-win_amd64.pyd       |   Bin [31m0[m -> [32m475136[m bytes
+ .../Lib/site-packages/contourpy/_contourpy.pyi     |   199 [32m+[m
+ live_env/Lib/site-packages/contourpy/_version.py   |     1 [32m+[m
+ live_env/Lib/site-packages/contourpy/array.py      |   261 [32m+[m
+ live_env/Lib/site-packages/contourpy/chunk.py      |    95 [32m+[m
+ live_env/Lib/site-packages/contourpy/convert.py    |   621 [32m+[m
+ live_env/Lib/site-packages/contourpy/dechunk.py    |   207 [32m+[m
+ live_env/Lib/site-packages/contourpy/enum_util.py  |    57 [32m+[m
+ live_env/Lib/site-packages/contourpy/py.typed      |     0
+ live_env/Lib/site-packages/contourpy/typecheck.py  |   203 [32m+[m
+ live_env/Lib/site-packages/contourpy/types.py      |    13 [32m+[m
+ .../Lib/site-packages/contourpy/util/__init__.py   |     5 [32m+[m
+ .../util/__pycache__/__init__.cpython-312.pyc      |   Bin [31m0[m -> [32m309[m bytes
+ .../util/__pycache__/_build_config.cpython-312.pyc |   Bin [31m0[m -> [32m2177[m bytes
+ .../__pycache__/bokeh_renderer.cpython-312.pyc     |   Bin [31m0[m -> [32m18409[m bytes
+ .../util/__pycache__/bokeh_util.cpython-312.pyc    |   Bin [31m0[m -> [32m3620[m bytes
+ .../util/__pycache__/data.cpython-312.pyc          |   Bin [31m0[m -> [32m4161[m bytes
+ .../util/__pycache__/mpl_renderer.cpython-312.pyc  |   Bin [31m0[m -> [32m26522[m bytes
+ .../util/__pycache__/mpl_util.cpython-312.pyc      |   Bin [31m0[m -> [32m4945[m bytes
+ .../util/__pycache__/renderer.cpython-312.pyc      |   Bin [31m0[m -> [32m7213[m bytes
+ .../site-packages/contourpy/util/_build_config.py  |    60 [32m+[m
+ .../site-packages/contourpy/util/bokeh_renderer.py |   339 [32m+[m
+ .../Lib/site-packages/contourpy/util/bokeh_util.py |    74 [32m+[m
+ live_env/Lib/site-packages/contourpy/util/data.py  |    78 [32m+[m
+ .../site-packages/contourpy/util/mpl_renderer.py   |   535 [32m+[m
+ .../Lib/site-packages/contourpy/util/mpl_util.py   |    77 [32m+[m
+ .../Lib/site-packages/contourpy/util/renderer.py   |   166 [32m+[m
+ live_env/Lib/site-packages/cpuinfo/__init__.py     |     5 [32m+[m
+ live_env/Lib/site-packages/cpuinfo/__main__.py     |     5 [32m+[m
+ .../cpuinfo/__pycache__/__init__.cpython-312.pyc   |   Bin [31m0[m -> [32m212[m bytes
+ .../cpuinfo/__pycache__/__main__.cpython-312.pyc   |   Bin [31m0[m -> [32m232[m bytes
+ .../cpuinfo/__pycache__/cpuinfo.cpython-312.pyc    |   Bin [31m0[m -> [32m109051[m bytes
+ live_env/Lib/site-packages/cpuinfo/cpuinfo.py      |  2827 [32m+[m
+ live_env/Lib/site-packages/cv2/Error/__init__.pyi  |   118 [32m+[m
+ .../Lib/site-packages/cv2/LICENSE-3RD-PARTY.txt    |  3513 [32m+[m
+ live_env/Lib/site-packages/cv2/LICENSE.txt         |    21 [32m+[m
+ live_env/Lib/site-packages/cv2/__init__.py         |   181 [32m+[m
+ live_env/Lib/site-packages/cv2/__init__.pyi        |  6502 [32m++[m
+ .../cv2/__pycache__/__init__.cpython-312.pyc       |   Bin [31m0[m -> [32m9586[m bytes
+ .../cv2/__pycache__/config-3.cpython-312.pyc       |   Bin [31m0[m -> [32m1204[m bytes
+ .../cv2/__pycache__/config.cpython-312.pyc         |   Bin [31m0[m -> [32m398[m bytes
+ .../__pycache__/load_config_py2.cpython-312.pyc    |   Bin [31m0[m -> [32m452[m bytes
+ .../__pycache__/load_config_py3.cpython-312.pyc    |   Bin [31m0[m -> [32m774[m bytes
+ .../cv2/__pycache__/version.cpython-312.pyc        |   Bin [31m0[m -> [32m263[m bytes
+ live_env/Lib/site-packages/cv2/aruco/__init__.pyi  |   316 [32m+[m
+ .../Lib/site-packages/cv2/barcode/__init__.pyi     |    39 [32m+[m
+ live_env/Lib/site-packages/cv2/config-3.py         |    24 [32m+[m
+ live_env/Lib/site-packages/cv2/config.py           |     5 [32m+[m
+ live_env/Lib/site-packages/cv2/cuda/__init__.pyi   |   513 [32m+[m
+ live_env/Lib/site-packages/cv2/cv2.pyd             |   Bin [31m0[m -> [32m70967296[m bytes
+ live_env/Lib/site-packages/cv2/data/__init__.py    |     3 [32m+[m
+ .../cv2/data/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m363[m bytes
+ .../Lib/site-packages/cv2/data/haarcascade_eye.xml | 12213 [32m+++[m
+ .../cv2/data/haarcascade_eye_tree_eyeglasses.xml   | 22619 [32m+++++[m
+ .../cv2/data/haarcascade_frontalcatface.xml        | 14382 [32m+++[m
+ .../data/haarcascade_frontalcatface_extended.xml   | 13394 [32m+++[m
+ .../cv2/data/haarcascade_frontalface_alt.xml       | 24350 [32m+++++[m
+ .../cv2/data/haarcascade_frontalface_alt2.xml      | 20719 [32m++++[m
+ .../cv2/data/haarcascade_frontalface_alt_tree.xml  | 96484 [32m+++++++++++++++++++[m
+ .../cv2/data/haarcascade_frontalface_default.xml   | 33314 [32m+++++++[m
+ .../cv2/data/haarcascade_fullbody.xml              | 17030 [32m++++[m
+ .../cv2/data/haarcascade_lefteye_2splits.xml       |  7390 [32m++[m
+ .../haarcascade_license_plate_rus_16stages.xml     |  1404 [32m+[m
+ .../cv2/data/haarcascade_lowerbody.xml             | 14056 [32m+++[m
+ .../cv2/data/haarcascade_profileface.xml           | 29690 [32m++++++[m
+ .../cv2/data/haarcascade_righteye_2splits.xml      |  7407 [32m++[m
+ .../cv2/data/haarcascade_russian_plate_number.xml  |  2656 [32m+[m
+ .../site-packages/cv2/data/haarcascade_smile.xml   |  6729 [32m++[m
+ .../cv2/data/haarcascade_upperbody.xml             | 28134 [32m++++++[m
+ live_env/Lib/site-packages/cv2/detail/__init__.pyi |   600 [32m+[m
+ live_env/Lib/site-packages/cv2/dnn/__init__.pyi    |   536 [32m+[m
+ .../Lib/site-packages/cv2/fisheye/__init__.pyi     |    88 [32m+[m
+ live_env/Lib/site-packages/cv2/flann/__init__.pyi  |    64 [32m+[m
+ live_env/Lib/site-packages/cv2/gapi/__init__.py    |   323 [32m+[m
+ live_env/Lib/site-packages/cv2/gapi/__init__.pyi   |   349 [32m+[m
+ .../cv2/gapi/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m25152[m bytes
+ .../Lib/site-packages/cv2/gapi/core/__init__.pyi   |     7 [32m+[m
+ .../site-packages/cv2/gapi/core/cpu/__init__.pyi   |     9 [32m+[m
+ .../site-packages/cv2/gapi/core/fluid/__init__.pyi |     9 [32m+[m
+ .../site-packages/cv2/gapi/core/ocl/__init__.pyi   |     9 [32m+[m
+ .../Lib/site-packages/cv2/gapi/ie/__init__.pyi     |    51 [32m+[m
+ .../site-packages/cv2/gapi/ie/detail/__init__.pyi  |    12 [32m+[m
+ .../site-packages/cv2/gapi/imgproc/__init__.pyi    |     5 [32m+[m
+ .../cv2/gapi/imgproc/fluid/__init__.pyi            |     9 [32m+[m
+ .../Lib/site-packages/cv2/gapi/oak/__init__.pyi    |    37 [32m+[m
+ .../Lib/site-packages/cv2/gapi/onnx/__init__.pyi   |    55 [32m+[m
+ .../site-packages/cv2/gapi/onnx/ep/__init__.pyi    |    63 [32m+[m
+ .../Lib/site-packages/cv2/gapi/ot/__init__.pyi     |    32 [32m+[m
+ .../Lib/site-packages/cv2/gapi/ot/cpu/__init__.pyi |     9 [32m+[m
+ .../Lib/site-packages/cv2/gapi/ov/__init__.pyi     |    74 [32m+[m
+ .../Lib/site-packages/cv2/gapi/own/__init__.pyi    |     5 [32m+[m
+ .../site-packages/cv2/gapi/own/detail/__init__.pyi |    10 [32m+[m
+ .../Lib/site-packages/cv2/gapi/render/__init__.pyi |     5 [32m+[m
+ .../site-packages/cv2/gapi/render/ocv/__init__.pyi |     9 [32m+[m
+ .../site-packages/cv2/gapi/streaming/__init__.pyi  |    42 [32m+[m
+ .../Lib/site-packages/cv2/gapi/video/__init__.pyi  |    10 [32m+[m
+ .../Lib/site-packages/cv2/gapi/wip/__init__.pyi    |    41 [32m+[m
+ .../site-packages/cv2/gapi/wip/draw/__init__.pyi   |   119 [32m+[m
+ .../site-packages/cv2/gapi/wip/gst/__init__.pyi    |    17 [32m+[m
+ .../site-packages/cv2/gapi/wip/onevpl/__init__.pyi |    16 [32m+[m
+ live_env/Lib/site-packages/cv2/ipp/__init__.pyi    |    14 [32m+[m
+ live_env/Lib/site-packages/cv2/load_config_py2.py  |     6 [32m+[m
+ live_env/Lib/site-packages/cv2/load_config_py3.py  |     9 [32m+[m
+ .../Lib/site-packages/cv2/mat_wrapper/__init__.py  |    40 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m1921[m bytes
+ live_env/Lib/site-packages/cv2/misc/__init__.py    |     1 [32m+[m
+ .../cv2/misc/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m210[m bytes
+ .../cv2/misc/__pycache__/version.cpython-312.pyc   |   Bin [31m0[m -> [32m368[m bytes
+ live_env/Lib/site-packages/cv2/misc/version.py     |     5 [32m+[m
+ live_env/Lib/site-packages/cv2/ml/__init__.pyi     |   695 [32m+[m
+ live_env/Lib/site-packages/cv2/ocl/__init__.pyi    |   252 [32m+[m
+ live_env/Lib/site-packages/cv2/ogl/__init__.pyi    |    51 [32m+[m
+ .../cv2/opencv_videoio_ffmpeg4120_64.dll           |   Bin [31m0[m -> [32m28349440[m bytes
+ .../Lib/site-packages/cv2/parallel/__init__.pyi    |     6 [32m+[m
+ live_env/Lib/site-packages/cv2/py.typed            |     0
+ .../Lib/site-packages/cv2/samples/__init__.pyi     |    12 [32m+[m
+ .../site-packages/cv2/segmentation/__init__.pyi    |    39 [32m+[m
+ live_env/Lib/site-packages/cv2/typing/__init__.py  |   180 [32m+[m
+ .../typing/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m6824[m bytes
+ live_env/Lib/site-packages/cv2/utils/__init__.py   |    14 [32m+[m
+ live_env/Lib/site-packages/cv2/utils/__init__.pyi  |   109 [32m+[m
+ .../cv2/utils/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m612[m bytes
+ .../Lib/site-packages/cv2/utils/fs/__init__.pyi    |     6 [32m+[m
+ .../site-packages/cv2/utils/nested/__init__.pyi    |    31 [32m+[m
+ live_env/Lib/site-packages/cv2/version.py          |     5 [32m+[m
+ .../cv2/videoio_registry/__init__.pyi              |    31 [32m+[m
+ .../cycler-0.12.1.dist-info/INSTALLER              |     1 [32m+[m
+ .../site-packages/cycler-0.12.1.dist-info/LICENSE  |    27 [32m+[m
+ .../site-packages/cycler-0.12.1.dist-info/METADATA |    78 [32m+[m
+ .../site-packages/cycler-0.12.1.dist-info/RECORD   |     9 [32m+[m
+ .../site-packages/cycler-0.12.1.dist-info/WHEEL    |     5 [32m+[m
+ .../cycler-0.12.1.dist-info/top_level.txt          |     1 [32m+[m
+ live_env/Lib/site-packages/cycler/__init__.py      |   573 [32m+[m
+ .../cycler/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m22934[m bytes
+ live_env/Lib/site-packages/cycler/py.typed         |     0
+ live_env/Lib/site-packages/dateutil/__init__.py    |    24 [32m+[m
+ .../dateutil/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m1106[m bytes
+ .../dateutil/__pycache__/_common.cpython-312.pyc   |   Bin [31m0[m -> [32m1903[m bytes
+ .../dateutil/__pycache__/_version.cpython-312.pyc  |   Bin [31m0[m -> [32m282[m bytes
+ .../dateutil/__pycache__/easter.cpython-312.pyc    |   Bin [31m0[m -> [32m2826[m bytes
+ .../__pycache__/relativedelta.cpython-312.pyc      |   Bin [31m0[m -> [32m28336[m bytes
+ .../dateutil/__pycache__/rrule.cpython-312.pyc     |   Bin [31m0[m -> [32m69199[m bytes
+ .../dateutil/__pycache__/tzwin.cpython-312.pyc     |   Bin [31m0[m -> [32m185[m bytes
+ .../dateutil/__pycache__/utils.cpython-312.pyc     |   Bin [31m0[m -> [32m2538[m bytes
+ live_env/Lib/site-packages/dateutil/_common.py     |    43 [32m+[m
+ live_env/Lib/site-packages/dateutil/_version.py    |     4 [32m+[m
+ live_env/Lib/site-packages/dateutil/easter.py      |    89 [32m+[m
+ .../Lib/site-packages/dateutil/parser/__init__.py  |    61 [32m+[m
+ .../parser/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m2632[m bytes
+ .../parser/__pycache__/_parser.cpython-312.pyc     |   Bin [31m0[m -> [32m61804[m bytes
+ .../parser/__pycache__/isoparser.cpython-312.pyc   |   Bin [31m0[m -> [32m15558[m bytes
+ .../Lib/site-packages/dateutil/parser/_parser.py   |  1613 [32m+[m
+ .../Lib/site-packages/dateutil/parser/isoparser.py |   416 [32m+[m
+ .../Lib/site-packages/dateutil/relativedelta.py    |   599 [32m+[m
+ live_env/Lib/site-packages/dateutil/rrule.py       |  1737 [32m+[m
+ live_env/Lib/site-packages/dateutil/tz/__init__.py |    12 [32m+[m
+ .../tz/__pycache__/__init__.cpython-312.pyc        |   Bin [31m0[m -> [32m685[m bytes
+ .../tz/__pycache__/_common.cpython-312.pyc         |   Bin [31m0[m -> [32m14138[m bytes
+ .../tz/__pycache__/_factories.cpython-312.pyc      |   Bin [31m0[m -> [32m4571[m bytes
+ .../dateutil/tz/__pycache__/tz.cpython-312.pyc     |   Bin [31m0[m -> [32m65985[m bytes
+ .../dateutil/tz/__pycache__/win.cpython-312.pyc    |   Bin [31m0[m -> [32m17241[m bytes
+ live_env/Lib/site-packages/dateutil/tz/_common.py  |   419 [32m+[m
+ .../Lib/site-packages/dateutil/tz/_factories.py    |    80 [32m+[m
+ live_env/Lib/site-packages/dateutil/tz/tz.py       |  1849 [32m+[m
+ live_env/Lib/site-packages/dateutil/tz/win.py      |   370 [32m+[m
+ live_env/Lib/site-packages/dateutil/tzwin.py       |     2 [32m+[m
+ live_env/Lib/site-packages/dateutil/utils.py       |    71 [32m+[m
+ .../site-packages/dateutil/zoneinfo/__init__.py    |   167 [32m+[m
+ .../zoneinfo/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m7408[m bytes
+ .../zoneinfo/__pycache__/rebuild.cpython-312.pyc   |   Bin [31m0[m -> [32m3934[m bytes
+ .../dateutil/zoneinfo/dateutil-zoneinfo.tar.gz     |   Bin [31m0[m -> [32m156400[m bytes
+ .../Lib/site-packages/dateutil/zoneinfo/rebuild.py |    75 [32m+[m
+ .../Lib/site-packages/distutils-precedence.pth     |     1 [32m+[m
+ .../filelock-3.18.0.dist-info/INSTALLER            |     1 [32m+[m
+ .../filelock-3.18.0.dist-info/METADATA             |    58 [32m+[m
+ .../site-packages/filelock-3.18.0.dist-info/RECORD |    24 [32m+[m
+ .../site-packages/filelock-3.18.0.dist-info/WHEEL  |     4 [32m+[m
+ .../filelock-3.18.0.dist-info/licenses/LICENSE     |    24 [32m+[m
+ live_env/Lib/site-packages/filelock/__init__.py    |    70 [32m+[m
+ .../filelock/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m1547[m bytes
+ .../filelock/__pycache__/_api.cpython-312.pyc      |   Bin [31m0[m -> [32m16600[m bytes
+ .../filelock/__pycache__/_error.cpython-312.pyc    |   Bin [31m0[m -> [32m1736[m bytes
+ .../filelock/__pycache__/_soft.cpython-312.pyc     |   Bin [31m0[m -> [32m2435[m bytes
+ .../filelock/__pycache__/_unix.cpython-312.pyc     |   Bin [31m0[m -> [32m3526[m bytes
+ .../filelock/__pycache__/_util.cpython-312.pyc     |   Bin [31m0[m -> [32m1982[m bytes
+ .../filelock/__pycache__/_windows.cpython-312.pyc  |   Bin [31m0[m -> [32m3246[m bytes
+ .../filelock/__pycache__/asyncio.cpython-312.pyc   |   Bin [31m0[m -> [32m15539[m bytes
+ .../filelock/__pycache__/version.cpython-312.pyc   |   Bin [31m0[m -> [32m621[m bytes
+ live_env/Lib/site-packages/filelock/_api.py        |   403 [32m+[m
+ live_env/Lib/site-packages/filelock/_error.py      |    30 [32m+[m
+ live_env/Lib/site-packages/filelock/_soft.py       |    47 [32m+[m
+ live_env/Lib/site-packages/filelock/_unix.py       |    70 [32m+[m
+ live_env/Lib/site-packages/filelock/_util.py       |    52 [32m+[m
+ live_env/Lib/site-packages/filelock/_windows.py    |    65 [32m+[m
+ live_env/Lib/site-packages/filelock/asyncio.py     |   342 [32m+[m
+ live_env/Lib/site-packages/filelock/py.typed       |     0
+ live_env/Lib/site-packages/filelock/version.py     |    21 [32m+[m
+ live_env/Lib/site-packages/fontTools/__init__.py   |     8 [32m+[m
+ live_env/Lib/site-packages/fontTools/__main__.py   |    35 [32m+[m
+ .../fontTools/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m415[m bytes
+ .../fontTools/__pycache__/__main__.cpython-312.pyc |   Bin [31m0[m -> [32m1232[m bytes
+ .../fontTools/__pycache__/afmLib.cpython-312.pyc   |   Bin [31m0[m -> [32m16697[m bytes
+ .../fontTools/__pycache__/agl.cpython-312.pyc      |   Bin [31m0[m -> [32m112713[m bytes
+ .../__pycache__/fontBuilder.cpython-312.pyc        |   Bin [31m0[m -> [32m36679[m bytes
+ .../fontTools/__pycache__/help.cpython-312.pyc     |   Bin [31m0[m -> [32m2010[m bytes
+ .../fontTools/__pycache__/tfmLib.cpython-312.pyc   |   Bin [31m0[m -> [32m18271[m bytes
+ .../fontTools/__pycache__/ttx.cpython-312.pyc      |   Bin [31m0[m -> [32m19726[m bytes
+ .../fontTools/__pycache__/unicode.cpython-312.pyc  |   Bin [31m0[m -> [32m2313[m bytes
+ live_env/Lib/site-packages/fontTools/afmLib.py     |   439 [32m+[m
+ live_env/Lib/site-packages/fontTools/agl.py        |  5233 [32m+[m
+ .../site-packages/fontTools/cffLib/CFF2ToCFF.py    |   203 [32m+[m
+ .../site-packages/fontTools/cffLib/CFFToCFF2.py    |   305 [32m+[m
+ .../Lib/site-packages/fontTools/cffLib/__init__.py |  3694 [32m+[m
+ .../cffLib/__pycache__/CFF2ToCFF.cpython-312.pyc   |   Bin [31m0[m -> [32m8170[m bytes
+ .../cffLib/__pycache__/CFFToCFF2.cpython-312.pyc   |   Bin [31m0[m -> [32m10184[m bytes
+ .../cffLib/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m124000[m bytes
+ .../cffLib/__pycache__/specializer.cpython-312.pyc |   Bin [31m0[m -> [32m28649[m bytes
+ .../cffLib/__pycache__/transforms.cpython-312.pyc  |   Bin [31m0[m -> [32m21514[m bytes
+ .../cffLib/__pycache__/width.cpython-312.pyc       |   Bin [31m0[m -> [32m9847[m bytes
+ .../site-packages/fontTools/cffLib/specializer.py  |   927 [32m+[m
+ .../site-packages/fontTools/cffLib/transforms.py   |   490 [32m+[m
+ .../Lib/site-packages/fontTools/cffLib/width.py    |   210 [32m+[m
+ .../site-packages/fontTools/colorLib/__init__.py   |     0
+ .../colorLib/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m170[m bytes
+ .../colorLib/__pycache__/builder.cpython-312.pyc   |   Bin [31m0[m -> [32m29929[m bytes
+ .../colorLib/__pycache__/errors.cpython-312.pyc    |   Bin [31m0[m -> [32m358[m bytes
+ .../colorLib/__pycache__/geometry.cpython-312.pyc  |   Bin [31m0[m -> [32m5346[m bytes
+ .../__pycache__/table_builder.cpython-312.pyc      |   Bin [31m0[m -> [32m9938[m bytes
+ .../colorLib/__pycache__/unbuilder.cpython-312.pyc |   Bin [31m0[m -> [32m3624[m bytes
+ .../site-packages/fontTools/colorLib/builder.py    |   664 [32m+[m
+ .../Lib/site-packages/fontTools/colorLib/errors.py |     2 [32m+[m
+ .../site-packages/fontTools/colorLib/geometry.py   |   143 [32m+[m
+ .../fontTools/colorLib/table_builder.py            |   223 [32m+[m
+ .../site-packages/fontTools/colorLib/unbuilder.py  |    81 [32m+[m
+ .../Lib/site-packages/fontTools/config/__init__.py |    90 [32m+[m
+ .../config/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m3702[m bytes
+ .../Lib/site-packages/fontTools/cu2qu/__init__.py  |    15 [32m+[m
+ .../Lib/site-packages/fontTools/cu2qu/__main__.py  |     6 [32m+[m
+ .../cu2qu/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m196[m bytes
+ .../cu2qu/__pycache__/__main__.cpython-312.pyc     |   Bin [31m0[m -> [32m345[m bytes
+ .../cu2qu/__pycache__/benchmark.cpython-312.pyc    |   Bin [31m0[m -> [32m2742[m bytes
+ .../cu2qu/__pycache__/cli.cpython-312.pyc          |   Bin [31m0[m -> [32m8565[m bytes
+ .../cu2qu/__pycache__/cu2qu.cpython-312.pyc        |   Bin [31m0[m -> [32m21919[m bytes
+ .../cu2qu/__pycache__/errors.cpython-312.pyc       |   Bin [31m0[m -> [32m4957[m bytes
+ .../cu2qu/__pycache__/ufo.cpython-312.pyc          |   Bin [31m0[m -> [32m14265[m bytes
+ .../Lib/site-packages/fontTools/cu2qu/benchmark.py |    54 [32m+[m
+ live_env/Lib/site-packages/fontTools/cu2qu/cli.py  |   198 [32m+[m
+ live_env/Lib/site-packages/fontTools/cu2qu/cu2qu.c | 15545 [32m+++[m
+ .../fontTools/cu2qu/cu2qu.cp312-win_amd64.pyd      |   Bin [31m0[m -> [32m100864[m bytes
+ .../Lib/site-packages/fontTools/cu2qu/cu2qu.py     |   531 [32m+[m
+ .../Lib/site-packages/fontTools/cu2qu/errors.py    |    77 [32m+[m
+ live_env/Lib/site-packages/fontTools/cu2qu/ufo.py  |   349 [32m+[m
+ .../fontTools/designspaceLib/__init__.py           |  3338 [32m+[m
+ .../fontTools/designspaceLib/__main__.py           |     6 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m131118[m bytes
+ .../__pycache__/__main__.cpython-312.pyc           |   Bin [31m0[m -> [32m363[m bytes
+ .../__pycache__/split.cpython-312.pyc              |   Bin [31m0[m -> [32m17885[m bytes
+ .../__pycache__/statNames.cpython-312.pyc          |   Bin [31m0[m -> [32m9442[m bytes
+ .../__pycache__/types.cpython-312.pyc              |   Bin [31m0[m -> [32m6321[m bytes
+ .../fontTools/designspaceLib/split.py              |   475 [32m+[m
+ .../fontTools/designspaceLib/statNames.py          |   260 [32m+[m
+ .../fontTools/designspaceLib/types.py              |   147 [32m+[m
+ .../site-packages/fontTools/encodings/MacRoman.py  |   258 [32m+[m
+ .../fontTools/encodings/StandardEncoding.py        |   258 [32m+[m
+ .../site-packages/fontTools/encodings/__init__.py  |     1 [32m+[m
+ .../encodings/__pycache__/MacRoman.cpython-312.pyc |   Bin [31m0[m -> [32m2224[m bytes
+ .../__pycache__/StandardEncoding.cpython-312.pyc   |   Bin [31m0[m -> [32m1814[m bytes
+ .../encodings/__pycache__/__init__.cpython-312.pyc |   Bin [31m0[m -> [32m254[m bytes
+ .../encodings/__pycache__/codecs.cpython-312.pyc   |   Bin [31m0[m -> [32m5721[m bytes
+ .../site-packages/fontTools/encodings/codecs.py    |   135 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/__init__.py |     4 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/__main__.py |    78 [32m+[m
+ .../feaLib/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m253[m bytes
+ .../feaLib/__pycache__/__main__.cpython-312.pyc    |   Bin [31m0[m -> [32m3280[m bytes
+ .../feaLib/__pycache__/ast.cpython-312.pyc         |   Bin [31m0[m -> [32m118656[m bytes
+ .../feaLib/__pycache__/builder.cpython-312.pyc     |   Bin [31m0[m -> [32m84864[m bytes
+ .../feaLib/__pycache__/error.cpython-312.pyc       |   Bin [31m0[m -> [32m1443[m bytes
+ .../feaLib/__pycache__/lexer.cpython-312.pyc       |   Bin [31m0[m -> [32m15211[m bytes
+ .../feaLib/__pycache__/location.cpython-312.pyc    |   Bin [31m0[m -> [32m790[m bytes
+ .../__pycache__/lookupDebugInfo.cpython-312.pyc    |   Bin [31m0[m -> [32m708[m bytes
+ .../feaLib/__pycache__/parser.cpython-312.pyc      |   Bin [31m0[m -> [32m113681[m bytes
+ .../__pycache__/variableScalar.cpython-312.pyc     |   Bin [31m0[m -> [32m7559[m bytes
+ live_env/Lib/site-packages/fontTools/feaLib/ast.py |  2143 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/builder.py  |  1797 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/error.py    |    22 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/lexer.c     | 17336 [32m++++[m
+ .../fontTools/feaLib/lexer.cp312-win_amd64.pyd     |   Bin [31m0[m -> [32m118784[m bytes
+ .../Lib/site-packages/fontTools/feaLib/lexer.py    |   287 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/location.py |    12 [32m+[m
+ .../fontTools/feaLib/lookupDebugInfo.py            |    12 [32m+[m
+ .../Lib/site-packages/fontTools/feaLib/parser.py   |  2379 [32m+[m
+ .../fontTools/feaLib/variableScalar.py             |   113 [32m+[m
+ .../Lib/site-packages/fontTools/fontBuilder.py     |  1014 [32m+[m
+ live_env/Lib/site-packages/fontTools/help.py       |    36 [32m+[m
+ .../Lib/site-packages/fontTools/merge/__init__.py  |   248 [32m+[m
+ .../Lib/site-packages/fontTools/merge/__main__.py  |     6 [32m+[m
+ .../merge/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m11488[m bytes
+ .../merge/__pycache__/__main__.cpython-312.pyc     |   Bin [31m0[m -> [32m345[m bytes
+ .../merge/__pycache__/base.cpython-312.pyc         |   Bin [31m0[m -> [32m3860[m bytes
+ .../merge/__pycache__/cmap.cpython-312.pyc         |   Bin [31m0[m -> [32m6471[m bytes
+ .../merge/__pycache__/layout.cpython-312.pyc       |   Bin [31m0[m -> [32m23757[m bytes
+ .../merge/__pycache__/options.cpython-312.pyc      |   Bin [31m0[m -> [32m3225[m bytes
+ .../merge/__pycache__/tables.cpython-312.pyc       |   Bin [31m0[m -> [32m13022[m bytes
+ .../merge/__pycache__/unicode.cpython-312.pyc      |   Bin [31m0[m -> [32m1768[m bytes
+ .../merge/__pycache__/util.cpython-312.pyc         |   Bin [31m0[m -> [32m7528[m bytes
+ live_env/Lib/site-packages/fontTools/merge/base.py |    81 [32m+[m
+ live_env/Lib/site-packages/fontTools/merge/cmap.py |   173 [32m+[m
+ .../Lib/site-packages/fontTools/merge/layout.py    |   526 [32m+[m
+ .../Lib/site-packages/fontTools/merge/options.py   |    85 [32m+[m
+ .../Lib/site-packages/fontTools/merge/tables.py    |   352 [32m+[m
+ .../Lib/site-packages/fontTools/merge/unicode.py   |    78 [32m+[m
+ live_env/Lib/site-packages/fontTools/merge/util.py |   143 [32m+[m
+ .../Lib/site-packages/fontTools/misc/__init__.py   |     1 [32m+[m
+ .../misc/__pycache__/__init__.cpython-312.pyc      |   Bin [31m0[m -> [32m249[m bytes
+ .../misc/__pycache__/arrayTools.cpython-312.pyc    |   Bin [31m0[m -> [32m15005[m bytes
+ .../misc/__pycache__/bezierTools.cpython-312.pyc   |   Bin [31m0[m -> [32m56655[m bytes
+ .../misc/__pycache__/classifyTools.cpython-312.pyc |   Bin [31m0[m -> [32m6737[m bytes
+ .../misc/__pycache__/cliTools.cpython-312.pyc      |   Bin [31m0[m -> [32m2557[m bytes
+ .../misc/__pycache__/configTools.cpython-312.pyc   |   Bin [31m0[m -> [32m15842[m bytes
+ .../misc/__pycache__/cython.cpython-312.pyc        |   Bin [31m0[m -> [32m1157[m bytes
+ .../misc/__pycache__/dictTools.cpython-312.pyc     |   Bin [31m0[m -> [32m3904[m bytes
+ .../misc/__pycache__/eexec.cpython-312.pyc         |   Bin [31m0[m -> [32m4459[m bytes
+ .../misc/__pycache__/encodingTools.cpython-312.pyc |   Bin [31m0[m -> [32m1821[m bytes
+ .../misc/__pycache__/etree.cpython-312.pyc         |   Bin [31m0[m -> [32m15411[m bytes
+ .../misc/__pycache__/filenames.cpython-312.pyc     |   Bin [31m0[m -> [32m8515[m bytes
+ .../misc/__pycache__/fixedTools.cpython-312.pyc    |   Bin [31m0[m -> [32m8437[m bytes
+ .../misc/__pycache__/intTools.cpython-312.pyc      |   Bin [31m0[m -> [32m967[m bytes
+ .../misc/__pycache__/iterTools.cpython-312.pyc     |   Bin [31m0[m -> [32m693[m bytes
+ .../misc/__pycache__/lazyTools.cpython-312.pyc     |   Bin [31m0[m -> [32m2230[m bytes
+ .../misc/__pycache__/loggingTools.cpython-312.pyc  |   Bin [31m0[m -> [32m24763[m bytes
+ .../__pycache__/macCreatorType.cpython-312.pyc     |   Bin [31m0[m -> [32m2444[m bytes
+ .../misc/__pycache__/macRes.cpython-312.pyc        |   Bin [31m0[m -> [32m12930[m bytes
+ .../misc/__pycache__/psCharStrings.cpython-312.pyc |   Bin [31m0[m -> [32m61896[m bytes
+ .../misc/__pycache__/psLib.cpython-312.pyc         |   Bin [31m0[m -> [32m16969[m bytes
+ .../misc/__pycache__/psOperators.cpython-312.pyc   |   Bin [31m0[m -> [32m31263[m bytes
+ .../misc/__pycache__/py23.cpython-312.pyc          |   Bin [31m0[m -> [32m2876[m bytes
+ .../misc/__pycache__/roundTools.cpython-312.pyc    |   Bin [31m0[m -> [32m3910[m bytes
+ .../misc/__pycache__/sstruct.cpython-312.pyc       |   Bin [31m0[m -> [32m8537[m bytes
+ .../misc/__pycache__/symfont.cpython-312.pyc       |   Bin [31m0[m -> [32m12985[m bytes
+ .../misc/__pycache__/testTools.cpython-312.pyc     |   Bin [31m0[m -> [32m12918[m bytes
+ .../misc/__pycache__/textTools.cpython-312.pyc     |   Bin [31m0[m -> [32m6857[m bytes
+ .../misc/__pycache__/timeTools.cpython-312.pyc     |   Bin [31m0[m -> [32m3646[m bytes
+ .../misc/__pycache__/transform.cpython-312.pyc     |   Bin [31m0[m -> [32m20281[m bytes
+ .../misc/__pycache__/treeTools.cpython-312.pyc     |   Bin [31m0[m -> [32m1579[m bytes
+ .../misc/__pycache__/vector.cpython-312.pyc        |   Bin [31m0[m -> [32m8970[m bytes
+ .../misc/__pycache__/visitor.cpython-312.pyc       |   Bin [31m0[m -> [32m7308[m bytes
+ .../misc/__pycache__/xmlReader.cpython-312.pyc     |   Bin [31m0[m -> [32m8839[m bytes
+ .../misc/__pycache__/xmlWriter.cpython-312.pyc     |   Bin [31m0[m -> [32m10857[m bytes
+ .../Lib/site-packages/fontTools/misc/arrayTools.py |   424 [32m+[m
+ .../Lib/site-packages/fontTools/misc/bezierTools.c | 40136 [32m++++++++[m
+ .../fontTools/misc/bezierTools.cp312-win_amd64.pyd |   Bin [31m0[m -> [32m337408[m bytes
+ .../site-packages/fontTools/misc/bezierTools.py    |  1497 [32m+[m
+ .../site-packages/fontTools/misc/classifyTools.py  |   170 [32m+[m
+ .../Lib/site-packages/fontTools/misc/cliTools.py   |    53 [32m+[m
+ .../site-packages/fontTools/misc/configTools.py    |   349 [32m+[m
+ .../Lib/site-packages/fontTools/misc/cython.py     |    27 [32m+[m
+ .../Lib/site-packages/fontTools/misc/dictTools.py  |    83 [32m+[m
+ live_env/Lib/site-packages/fontTools/misc/eexec.py |   119 [32m+[m
+ .../site-packages/fontTools/misc/encodingTools.py  |    72 [32m+[m
+ live_env/Lib/site-packages/fontTools/misc/etree.py |   456 [32m+[m
+ .../Lib/site-packages/fontTools/misc/filenames.py  |   245 [32m+[m
+ .../fontTools/misc/filesystem/__init__.py          |    68 [32m+[m
+ .../__pycache__/__init__.cpython-312.pyc           |   Bin [31m0[m -> [32m2199[m bytes
+ .../filesystem/__pycache__/_base.cpython-312.pyc   |   Bin [31m0[m -> [32m7388[m bytes
+ .../filesystem/__pycache__/_copy.cpython-312.pyc   |   Bin [31m0[m -> [32m2439[m bytes
+ .../filesystem/__pycache__/_errors.cpython-312.pyc |   Bin [31m0[m -> [32m2261[m bytes
+ .../filesystem/__pycache__/_info.cpython-312.pyc   |   Bin [31m0[m -> [32m3976[m bytes
+ .../filesystem/__pycache__/_osfs.cpython-312.pyc   |   Bin [31m0[m -> [32m9231[m bytes
+ .../filesystem/__pycache__/_path.cpython-312.pyc   |   Bin [31m0[m -> [32m2888[m bytes
+ .../filesystem/__pycache__/_subfs.cpython-312.pyc  |   Bin [31m0[m -> [32m7068[m bytes
+ .../filesystem/__pycache__/_tempfs.cpython-312.pyc |   Bin [31m0[m -> [32m1832[m bytes
+ .../filesystem/__pycache__/_tools.cpython-312.pyc  |   Bin [31m0[m -> [32m1583[m bytes
+ .../filesystem/__pycache__/_walk.cpython-312.pyc   |   Bin [31m0[m -> [32m3217[m bytes
+ .../filesystem/__pycache__/_zipfs.cpython-312.pyc  |   Bin [31m0[m -> [32m10931[m bytes
+ .../fontTools/misc/filesystem/_base.py             |   134 [32m+[m
+ .../fontTools/misc/filesystem/_copy.py             |    45 [32m+[m
+ .../fontTools/misc/filesystem/_errors.py           |    54 [32m+[m
+ .../fontTools/misc/filesystem/_info.py             |    75 [32m+[m
+ .../fontTools/misc/filesystem/_osfs.py             |   164 [32m+[m
+ .../fontTools/misc/filesystem/_path.py             |    67 [32m+[m
+ .../fontTools/misc/filesystem/_subfs.py            |    92 [32m+[m
+ .../fontTools/misc/filesystem/_tempfs.py           |    34 [32m+[m
+ .../fontTools/misc/filesystem/_tools.py            |    34 [32m+[m
+ .../fontTools/misc/filesystem/_walk.py             |    55 [32m+[m
+ .../fontTools/misc/filesystem/_zipfs.py            |   204 [32m+[m
+ .../Lib/site-packages/fontTools/misc/fixedTools.py |   253 [32m+[m
+ .../Lib/site-packages/fontTools/misc/intTools.py   |    25 [32m+[m
+ .../Lib/site-packages/fontTools/misc/iterTools.py  |    12 [32m+[m
+ .../Lib/site-packages/fontTools/misc/lazyTools.py  |    42 [32m+[m
+ .../site-packages/fontTools/misc/loggingTools.py   |   543 [32m+[m
+ .../site-packages/fontTools/misc/macCreatorType.py |    56 [32m+[m
+ .../Lib/site-packages/fontTools/misc/macRes.py     |   261 [32m+[m
+ .../fontTools/misc/plistlib/__init__.py            |   681 [32m+[m
+ .../plistlib/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m26643[m bytes
+ .../site-packages/fontTools/misc/plistlib/py.typed |     0
+ .../site-packages/fontTools/misc/psCharStrings.py  |  1496 [32m+[m
+ live_env/Lib/site-packages/fontTools/misc/psLib.py |   398 [32m+[m
+ .../site-packages/fontTools/misc/psOperators.py    |   572 [32m+[m
+ live_env/Lib/site-packages/fontTools/misc/py23.py  |    96 [32m+[m
+ .../Lib/site-packages/fontTools/misc/roundTools.py |   110 [32m+[m
+ .../Lib/site-packages/fontTools/misc/sstruct.py    |   227 [32m+[m
+ .../Lib/site-packages/fontTools/misc/symfont.py    |   242 [32m+[m
+ .../Lib/site-packages/fontTools/misc/testTools.py  |   233 [32m+[m
+ .../Lib/site-packages/fontTools/misc/textTools.py  |   154 [32m+[m
+ .../Lib/site-packages/fontTools/misc/timeTools.py  |    88 [32m+[m
+ .../Lib/site-packages/fontTools/misc/transform.py  |   516 [32m+[m
+ .../Lib/site-packages/fontTools/misc/treeTools.py  |    45 [32m+[m
+ .../Lib/site-packages/fontTools/misc/vector.py     |   147 [32m+[m
+ .../Lib/site-packages/fontTools/misc/visitor.py    |   150 [32m+[m
+ .../Lib/site-packages/fontTools/misc/xmlReader.py  |   188 [32m+[m
+ .../Lib/site-packages/fontTools/misc/xmlWriter.py  |   231 [32m+[m
+ .../Lib/site-packages/fontTools/mtiLib/__init__.py |  1400 [32m+[m
+ .../Lib/site-packages/fontTools/mtiLib/__main__.py |     5 [32m+[m
+ .../mtiLib/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m72429[m bytes
+ .../mtiLib/__pycache__/__main__.cpython-312.pyc    |   Bin [31m0[m -> [32m345[m bytes
+ .../Lib/site-packages/fontTools/otlLib/__init__.py |     1 [32m+[m
+ .../otlLib/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m221[m bytes
+ .../otlLib/__pycache__/builder.cpython-312.pyc     |   Bin [31m0[m -> [32m154630[m bytes
+ .../otlLib/__pycache__/error.cpython-312.pyc       |   Bin [31m0[m -> [32m891[m bytes
+ .../__pycache__/maxContextCalc.cpython-312.pyc     |   Bin [31m0[m -> [32m3669[m bytes
+ .../Lib/site-packages/fontTools/otlLib/builder.py  |  3465 [32m+[m
+ .../Lib/site-packages/fontTools/otlLib/error.py    |    11 [32m+[m
+ .../fontTools/otlLib/maxContextCalc.py             |    96 [32m+[m
+ .../fontTools/otlLib/optimize/__init__.py          |    53 [32m+[m
+ .../fontTools/otlLib/optimize/__main__.py          |     6 [32m+[m
+ .../optimize/__pycache__/__init__.cpython-312.pyc  |   Bin [31m0[m -> [32m2513[m bytes
+ .../optimize/__pycache__/__main__.cpython-312.pyc  |   Bin [31m0[m -> [32m365[m bytes
+ .../optimize/__pycache__/gpos.cpython-312.pyc      |   Bin [31m0[m -> [32m18287[m bytes
+ .../fontTools/otlLib/optimize/gpos.py              |   439 [32m+[m
+ .../Lib/site-packages/fontTools/pens/__init__.py   |     1 [32m+[m
+ .../pens/__pycache__/__init__.cpython-312.pyc      |   Bin [31m0[m -> [32m249[m bytes
+ .../pens/__pycache__/areaPen.cpython-312.pyc       |   Bin [31m0[m -> [32m2937[m bytes
+ .../pens/__pycache__/basePen.cpython-312.pyc       |   Bin [31m0[m -> [32m20171[m bytes
+ .../pens/__pycache__/boundsPen.cpython-312.pyc     |   Bin [31m0[m -> [32m4701[m bytes
+ .../pens/__pycache__/cairoPen.cpython-312.pyc      |   Bin [31m0[m -> [32m1567[m bytes
+ .../pens/__pycache__/cocoaPen.cpython-312.pyc      |   Bin [31m0[m -> [32m1640[m bytes
+ .../pens/__pycache__/cu2quPen.cpython-312.pyc      |   Bin [31m0[m -> [32m15039[m bytes
+ .../explicitClosingLinePen.cpython-312.pyc         |   Bin [31m0[m -> [32m3687[m bytes
+ .../pens/__pycache__/filterPen.cpython-312.pyc     |   Bin [31m0[m -> [32m10791[m bytes
+ .../pens/__pycache__/freetypePen.cpython-312.pyc   |   Bin [31m0[m -> [32m23613[m bytes
+ .../pens/__pycache__/hashPointPen.cpython-312.pyc  |   Bin [31m0[m -> [32m4824[m bytes
+ .../pens/__pycache__/momentsPen.cpython-312.pyc    |   Bin [31m0[m -> [32m41040[m bytes
+ .../pens/__pycache__/perimeterPen.cpython-312.pyc  |   Bin [31m0[m -> [32m3980[m bytes
+ .../__pycache__/pointInsidePen.cpython-312.pyc     |   Bin [31m0[m -> [32m7028[m bytes
+ .../pens/__pycache__/pointPen.cpython-312.pyc      |   Bin [31m0[m -> [32m23850[m bytes
+ .../pens/__pycache__/qtPen.cpython-312.pyc         |   Bin [31m0[m -> [32m1788[m bytes
+ .../pens/__pycache__/qu2cuPen.cpython-312.pyc      |   Bin [31m0[m -> [32m3917[m bytes
+ .../pens/__pycache__/quartzPen.cpython-312.pyc     |   Bin [31m0[m -> [32m2498[m bytes
+ .../pens/__pycache__/recordingPen.cpython-312.pyc  |   Bin [31m0[m -> [32m15301[m bytes
+ .../pens/__pycache__/reportLabPen.cpython-312.pyc  |   Bin [31m0[m -> [32m3570[m bytes
+ .../__pycache__/reverseContourPen.cpython-312.pyc  |   Bin [31m0[m -> [32m3365[m bytes
+ .../pens/__pycache__/roundingPen.cpython-312.pyc   |   Bin [31m0[m -> [32m6679[m bytes
+ .../pens/__pycache__/statisticsPen.cpython-312.pyc |   Bin [31m0[m -> [32m13676[m bytes
+ .../pens/__pycache__/svgPathPen.cpython-312.pyc    |   Bin [31m0[m -> [32m11820[m bytes
+ .../__pycache__/t2CharStringPen.cpython-312.pyc    |   Bin [31m0[m -> [32m4606[m bytes
+ .../pens/__pycache__/teePen.cpython-312.pyc        |   Bin [31m0[m -> [32m2828[m bytes
+ .../pens/__pycache__/transformPen.cpython-312.pyc  |   Bin [31m0[m -> [32m6235[m bytes
+ .../pens/__pycache__/ttGlyphPen.cpython-312.pyc    |   Bin [31m0[m -> [32m16189[m bytes
+ .../pens/__pycache__/wxPen.cpython-312.pyc         |   Bin [31m0[m -> [32m1933[m bytes
+ .../Lib/site-packages/fontTools/pens/areaPen.py    |    52 [32m+[m
+ .../Lib/site-packages/fontTools/pens/basePen.py    |   475 [32m+[m
+ .../Lib/site-packages/fontTools/pens/boundsPen.py  |    98 [32m+[m
+ .../Lib/site-packages/fontTools/pens/cairoPen.py   |    26 [32m+[m
+ .../Lib/site-packages/fontTools/pens/cocoaPen.py   |    26 [32m+[m
+ .../Lib/site-packages/fontTools/pens/cu2quPen.py   |   325 [32m+[m
+ .../fontTools/pens/explicitClosingLinePen.py       |   101 [32m+[m
+ .../Lib/site-packages/fontTools/pens/filterPen.py  |   241 [32m+[m
+ .../site-packages/fontTools/pens/freetypePen.py    |   462 [32m+[m
+ .../site-packages/fontTools/pens/hashPointPen.py   |    89 [32m+[m
+ .../Lib/site-packages/fontTools/pens/momentsPen.c  | 13459 [32m+++[m
+ .../fontTools/pens/momentsPen.cp312-win_amd64.pyd  |   Bin [31m0[m -> [32m90624[m bytes
+ .../Lib/site-packages/fontTools/pens/momentsPen.py |   879 [32m+[m
+ .../site-packages/fontTools/pens/perimeterPen.py   |    69 [32m+[m
+ .../site-packages/fontTools/pens/pointInsidePen.py |   192 [32m+[m
+ .../Lib/site-packages/fontTools/pens/pointPen.py   |   609 [32m+[m
+ live_env/Lib/site-packages/fontTools/pens/qtPen.py |    29 [32m+[m
+ .../Lib/site-packages/fontTools/pens/qu2cuPen.py   |   105 [32m+[m
+ .../Lib/site-packages/fontTools/pens/quartzPen.py  |    43 [32m+[m
+ .../site-packages/fontTools/pens/recordingPen.py   |   335 [32m+[m
+ .../site-packages/fontTools/pens/reportLabPen.py   |    79 [32m+[m
+ .../fontTools/pens/reverseContourPen.py            |    96 [32m+[m
+ .../site-packages/fontTools/pens/roundingPen.py    |   130 [32m+[m
+ .../site-packages/fontTools/pens/statisticsPen.py  |   312 [32m+[m
+ .../Lib/site-packages/fontTools/pens/svgPathPen.py |   310 [32m+[m
+ .../fontTools/pens/t2CharStringPen.py              |    88 [32m+[m
+ .../Lib/site-packages/fontTools/pens/teePen.py     |    55 [32m+[m
+ .../site-packages/fontTools/pens/transformPen.py   |   115 [32m+[m
+ .../Lib/site-packages/fontTools/pens/ttGlyphPen.py |   335 [32m+[m
+ live_env/Lib/site-packages/fontTools/pens/wxPen.py |    29 [32m+[m
+ .../Lib/site-packages/fontTools/qu2cu/__init__.py  |    15 [32m+[m
+ .../Lib/site-packages/fontTools/qu2cu/__main__.py  |     7 [32m+[m
+ .../qu2cu/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m196[m bytes
+ .../qu2cu/__pycache__/__main__.cpython-312.pyc     |   Bin [31m0[m -> [32m345[m bytes
+ .../qu2cu/__pycache__/benchmark.cpython-312.pyc    |   Bin [31m0[m -> [32m2884[m bytes
+ .../qu2cu/__pycache__/cli.cpython-312.pyc          |   Bin [31m0[m -> [32m5211[m bytes
+ .../qu2cu/__pycache__/qu2cu.cpython-312.pyc        |   Bin [31m0[m -> [32m14542[m bytes
+ .../Lib/site-packages/fontTools/qu2cu/benchmark.py |    56 [32m+[m
+ live_env/Lib/site-packages/fontTools/qu2cu/cli.py  |   125 [32m+[m
+ live_env/Lib/site-packages/fontTools/qu2cu/qu2cu.c | 16738 [32m++++[m
+ .../fontTools/qu2cu/qu2cu.cp312-win_amd64.pyd      |   Bin [31m0[m -> [32m107008[m bytes
+ .../Lib/site-packages/fontTools/qu2cu/qu2cu.py     |   405 [32m+[m
+ .../Lib/site-packages/fontTools/subset/__init__.py |  3929 [32m+[m
+ .../Lib/site-packages/fontTools/subset/__main__.py |     6 [32m+[m
+ .../subset/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m195965[m bytes
+ .../subset/__pycache__/__main__.cpython-312.pyc    |   Bin [31m0[m -> [32m347[m bytes
+ .../subset/__pycache__/cff.cpython-312.pyc         |   Bin [31m0[m -> [32m9070[m bytes
+ .../subset/__pycache__/svg.cpython-312.pyc         |   Bin [31m0[m -> [32m9348[m bytes
+ .../subset/__pycache__/util.cpython-312.pyc        |   Bin [31m0[m -> [32m1262[m bytes
+ live_env/Lib/site-packages/fontTools/subset/cff.py |   184 [32m+[m
+ live_env/Lib/site-packages/fontTools/subset/svg.py |   253 [32m+[m
+ .../Lib/site-packages/fontTools/subset/util.py     |    25 [32m+[m
+ .../Lib/site-packages/fontTools/svgLib/__init__.py |     3 [32m+[m
+ .../svgLib/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m265[m bytes
+ .../fontTools/svgLib/path/__init__.py              |    65 [32m+[m
+ .../path/__pycache__/__init__.cpython-312.pyc      |   Bin [31m0[m -> [32m2924[m bytes
+ .../svgLib/path/__pycache__/arc.cpython-312.pyc    |   Bin [31m0[m -> [32m6571[m bytes
+ .../svgLib/path/__pycache__/parser.cpython-312.pyc |   Bin [31m0[m -> [32m9508[m bytes
+ .../svgLib/path/__pycache__/shapes.cpython-312.pyc |   Bin [31m0[m -> [32m10854[m bytes
+ .../Lib/site-packages/fontTools/svgLib/path/arc.py |   154 [32m+[m
+ .../site-packages/fontTools/svgLib/path/parser.py  |   322 [32m+[m
+ .../site-packages/fontTools/svgLib/path/shapes.py  |   183 [32m+[m
+ .../Lib/site-packages/fontTools/t1Lib/__init__.py  |   648 [32m+[m
+ .../t1Lib/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m26662[m bytes
+ live_env/Lib/site-packages/fontTools/tfmLib.py     |   460 [32m+[m
+ .../Lib/site-packages/fontTools/ttLib/__init__.py  |    30 [32m+[m
+ .../Lib/site-packages/fontTools/ttLib/__main__.py  |   148 [32m+[m
+ .../ttLib/__pycache__/__init__.cpython-312.pyc     |   Bin [31m0[m -> [32m1436[m bytes
+ .../ttLib/__pycache__/__main__.cpython-312.pyc     |   Bin [31m0[m -> [32m5388[m bytes
+ .../ttLib/__pycache__/macUtils.cpython-312.pyc     |   Bin [31m0[m -> [32m2692[m bytes
+ .../__pycache__/removeOverlaps.cpython-312.pyc     |   Bin [31m0[m -> [32m15336[m bytes
+ .../__pycache__/reorderGlyphs.cpython-312.pyc      |   Bin [31m0[m -> [32m13273[m bytes
+ .../ttLib/__pycache__/scaleUpem.cpython-312.pyc    |   Bin [31m0[m -> [32m18217[m bytes
+ .../ttLib/__pycache__/sfnt.cpython-312.pyc         |   Bin [31m0[m -> [32m29888[m bytes
+ .../__pycache__/standardGlyphOrder.cpython-312.pyc |   Bin [31m0[m -> [32m2324[m bytes
+ .../ttLib/__pycache__/ttCollection.cpython-312.pyc |   Bin [31m0[m -> [32m5724[m bytes
+ .../ttLib/__pycache__/ttFont.cpython-312.pyc       |   Bin [31m0[m -> [32m43668[m bytes
+ .../ttLib/__pycache__/ttGlyphSet.cpython-312.pyc   |   Bin [31m0[m -> [32m25326[m bytes
+ .../ttLib/__pycache__/ttVisitor.cpython-312.pyc    |   Bin [31m0[m -> [32m1661[m bytes
+ .../ttLib/__pycache__/woff2.cpython-312.pyc        |   Bin [31m0[m -> [32m73087[m bytes
+ .../Lib/site-packages/fontTools/ttLib/macUtils.py  |    54 [32m+[m
+ .../fontTools/ttLib/removeOverlaps.py              |   393 [32m+[m
+ .../site-packages/fontTools/ttLib/reorderGlyphs.py |   285 [32m+[m
+ .../Lib/site-packages/fontTools/ttLib/scaleUpem.py |   436 [32m+[m
+ live_env/Lib/site-packages/fontTools/ttLib/sfnt.py |   661 [32m+[m
+ .../fontTools/ttLib/standardGlyphOrder.py          |   271 [32m+[m
+ .../fontTools/ttLib/tables/B_A_S_E_.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/BitmapGlyphMetrics.py   |    64 [32m+[m
+ .../fontTools/ttLib/tables/C_B_D_T_.py             |   113 [32m+[m
+ .../fontTools/ttLib/tables/C_B_L_C_.py             |    19 [32m+[m
+ .../site-packages/fontTools/ttLib/tables/C_F_F_.py |    61 [32m+[m
+ .../fontTools/ttLib/tables/C_F_F__2.py             |    26 [32m+[m
+ .../fontTools/ttLib/tables/C_O_L_R_.py             |   165 [32m+[m
+ .../fontTools/ttLib/tables/C_P_A_L_.py             |   305 [32m+[m
+ .../fontTools/ttLib/tables/D_S_I_G_.py             |   158 [32m+[m
+ .../fontTools/ttLib/tables/D__e_b_g.py             |    35 [32m+[m
+ .../fontTools/ttLib/tables/DefaultTable.py         |    49 [32m+[m
+ .../fontTools/ttLib/tables/E_B_D_T_.py             |   835 [32m+[m
+ .../fontTools/ttLib/tables/E_B_L_C_.py             |   718 [32m+[m
+ .../fontTools/ttLib/tables/F_F_T_M_.py             |    52 [32m+[m
+ .../fontTools/ttLib/tables/F__e_a_t.py             |   149 [32m+[m
+ .../fontTools/ttLib/tables/G_D_E_F_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/G_M_A_P_.py             |   148 [32m+[m
+ .../fontTools/ttLib/tables/G_P_K_G_.py             |   133 [32m+[m
+ .../fontTools/ttLib/tables/G_P_O_S_.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/G_S_U_B_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/G_V_A_R_.py             |     5 [32m+[m
+ .../fontTools/ttLib/tables/G__l_a_t.py             |   235 [32m+[m
+ .../fontTools/ttLib/tables/G__l_o_c.py             |    85 [32m+[m
+ .../fontTools/ttLib/tables/H_V_A_R_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/J_S_T_F_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/L_T_S_H_.py             |    58 [32m+[m
+ .../fontTools/ttLib/tables/M_A_T_H_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/M_E_T_A_.py             |   352 [32m+[m
+ .../fontTools/ttLib/tables/M_V_A_R_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/O_S_2f_2.py             |   752 [32m+[m
+ .../fontTools/ttLib/tables/S_I_N_G_.py             |    99 [32m+[m
+ .../fontTools/ttLib/tables/S_T_A_T_.py             |    15 [32m+[m
+ .../site-packages/fontTools/ttLib/tables/S_V_G_.py |   223 [32m+[m
+ .../fontTools/ttLib/tables/S__i_l_f.py             |  1040 [32m+[m
+ .../fontTools/ttLib/tables/S__i_l_l.py             |    92 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_B_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_C_.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_D_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_J_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_P_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_S_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I_V_.py             |    26 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I__0.py             |    70 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I__1.py             |   163 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I__2.py             |    17 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I__3.py             |    22 [32m+[m
+ .../fontTools/ttLib/tables/T_S_I__5.py             |    60 [32m+[m
+ .../fontTools/ttLib/tables/T_T_F_A_.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/TupleVariation.py       |   884 [32m+[m
+ .../fontTools/ttLib/tables/V_A_R_C_.py             |    12 [32m+[m
+ .../fontTools/ttLib/tables/V_D_M_X_.py             |   249 [32m+[m
+ .../fontTools/ttLib/tables/V_O_R_G_.py             |   165 [32m+[m
+ .../fontTools/ttLib/tables/V_V_A_R_.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/__init__.py             |    98 [32m+[m
+ .../tables/__pycache__/B_A_S_E_.cpython-312.pyc    |   Bin [31m0[m -> [32m702[m bytes
+ .../__pycache__/BitmapGlyphMetrics.cpython-312.pyc |   Bin [31m0[m -> [32m2823[m bytes
+ .../tables/__pycache__/C_B_D_T_.cpython-312.pyc    |   Bin [31m0[m -> [32m5625[m bytes
+ .../tables/__pycache__/C_B_L_C_.cpython-312.pyc    |   Bin [31m0[m -> [32m812[m bytes
+ .../tables/__pycache__/C_F_F_.cpython-312.pyc      |   Bin [31m0[m -> [32m3628[m bytes
+ .../tables/__pycache__/C_F_F__2.cpython-312.pyc    |   Bin [31m0[m -> [32m1577[m bytes
+ .../tables/__pycache__/C_O_L_R_.cpython-312.pyc    |   Bin [31m0[m -> [32m8458[m bytes
+ .../tables/__pycache__/C_P_A_L_.cpython-312.pyc    |   Bin [31m0[m -> [32m16352[m bytes
+ .../tables/__pycache__/D_S_I_G_.cpython-312.pyc    |   Bin [31m0[m -> [32m7662[m bytes
+ .../tables/__pycache__/D__e_b_g.cpython-312.pyc    |   Bin [31m0[m -> [32m2558[m bytes
+ .../__pycache__/DefaultTable.cpython-312.pyc       |   Bin [31m0[m -> [32m3056[m bytes
+ .../tables/__pycache__/E_B_D_T_.cpython-312.pyc    |   Bin [31m0[m -> [32m36368[m bytes
+ .../tables/__pycache__/E_B_L_C_.cpython-312.pyc    |   Bin [31m0[m -> [32m33935[m bytes
+ .../tables/__pycache__/F_F_T_M_.cpython-312.pyc    |   Bin [31m0[m -> [32m2637[m bytes
+ .../tables/__pycache__/F__e_a_t.cpython-312.pyc    |   Bin [31m0[m -> [32m8530[m bytes
+ .../tables/__pycache__/G_D_E_F_.cpython-312.pyc    |   Bin [31m0[m -> [32m629[m bytes
+ .../tables/__pycache__/G_M_A_P_.cpython-312.pyc    |   Bin [31m0[m -> [32m7349[m bytes
+ .../tables/__pycache__/G_P_K_G_.cpython-312.pyc    |   Bin [31m0[m -> [32m6765[m bytes
+ .../tables/__pycache__/G_P_O_S_.cpython-312.pyc    |   Bin [31m0[m -> [32m730[m bytes
+ .../tables/__pycache__/G_S_U_B_.cpython-312.pyc    |   Bin [31m0[m -> [32m624[m bytes
+ .../tables/__pycache__/G_V_A_R_.cpython-312.pyc    |   Bin [31m0[m -> [32m428[m bytes
+ .../tables/__pycache__/G__l_a_t.cpython-312.pyc    |   Bin [31m0[m -> [32m12822[m bytes
+ .../tables/__pycache__/G__l_o_c.cpython-312.pyc    |   Bin [31m0[m -> [32m5016[m bytes
+ .../tables/__pycache__/H_V_A_R_.cpython-312.pyc    |   Bin [31m0[m -> [32m643[m bytes
+ .../tables/__pycache__/J_S_T_F_.cpython-312.pyc    |   Bin [31m0[m -> [32m645[m bytes
+ .../tables/__pycache__/L_T_S_H_.cpython-312.pyc    |   Bin [31m0[m -> [32m3193[m bytes
+ .../tables/__pycache__/M_A_T_H_.cpython-312.pyc    |   Bin [31m0[m -> [32m672[m bytes
+ .../tables/__pycache__/M_E_T_A_.cpython-312.pyc    |   Bin [31m0[m -> [32m14154[m bytes
+ .../tables/__pycache__/M_V_A_R_.cpython-312.pyc    |   Bin [31m0[m -> [32m638[m bytes
+ .../tables/__pycache__/O_S_2f_2.cpython-312.pyc    |   Bin [31m0[m -> [32m30511[m bytes
+ .../tables/__pycache__/S_I_N_G_.cpython-312.pyc    |   Bin [31m0[m -> [32m5105[m bytes
+ .../tables/__pycache__/S_T_A_T_.cpython-312.pyc    |   Bin [31m0[m -> [32m831[m bytes
+ .../tables/__pycache__/S_V_G_.cpython-312.pyc      |   Bin [31m0[m -> [32m9195[m bytes
+ .../tables/__pycache__/S__i_l_f.cpython-312.pyc    |   Bin [31m0[m -> [32m50685[m bytes
+ .../tables/__pycache__/S__i_l_l.cpython-312.pyc    |   Bin [31m0[m -> [32m5568[m bytes
+ .../tables/__pycache__/T_S_I_B_.cpython-312.pyc    |   Bin [31m0[m -> [32m676[m bytes
+ .../tables/__pycache__/T_S_I_C_.cpython-312.pyc    |   Bin [31m0[m -> [32m718[m bytes
+ .../tables/__pycache__/T_S_I_D_.cpython-312.pyc    |   Bin [31m0[m -> [32m676[m bytes
+ .../tables/__pycache__/T_S_I_J_.cpython-312.pyc    |   Bin [31m0[m -> [32m676[m bytes
+ .../tables/__pycache__/T_S_I_P_.cpython-312.pyc    |   Bin [31m0[m -> [32m676[m bytes
+ .../tables/__pycache__/T_S_I_S_.cpython-312.pyc    |   Bin [31m0[m -> [32m676[m bytes
+ .../tables/__pycache__/T_S_I_V_.cpython-312.pyc    |   Bin [31m0[m -> [32m1777[m bytes
+ .../tables/__pycache__/T_S_I__0.cpython-312.pyc    |   Bin [31m0[m -> [32m3567[m bytes
+ .../tables/__pycache__/T_S_I__1.cpython-312.pyc    |   Bin [31m0[m -> [32m6426[m bytes
+ .../tables/__pycache__/T_S_I__2.cpython-312.pyc    |   Bin [31m0[m -> [32m895[m bytes
+ .../tables/__pycache__/T_S_I__3.cpython-312.pyc    |   Bin [31m0[m -> [32m911[m bytes
+ .../tables/__pycache__/T_S_I__5.cpython-312.pyc    |   Bin [31m0[m -> [32m3335[m bytes
+ .../tables/__pycache__/T_T_F_A_.cpython-312.pyc    |   Bin [31m0[m -> [32m745[m bytes
+ .../__pycache__/TupleVariation.cpython-312.pyc     |   Bin [31m0[m -> [32m34825[m bytes
+ .../tables/__pycache__/V_A_R_C_.cpython-312.pyc    |   Bin [31m0[m -> [32m619[m bytes
+ .../tables/__pycache__/V_D_M_X_.cpython-312.pyc    |   Bin [31m0[m -> [32m11156[m bytes
+ .../tables/__pycache__/V_O_R_G_.cpython-312.pyc    |   Bin [31m0[m -> [32m8419[m bytes
+ .../tables/__pycache__/V_V_A_R_.cpython-312.pyc    |   Bin [31m0[m -> [32m649[m bytes
+ .../tables/__pycache__/__init__.cpython-312.pyc    |   Bin [31m0[m -> [32m3898[m bytes
+ .../tables/__pycache__/_a_n_k_r.cpython-312.pyc    |   Bin [31m0[m -> [32m816[m bytes
+ .../tables/__pycache__/_a_v_a_r.cpython-312.pyc    |   Bin [31m0[m -> [32m10084[m bytes
+ .../tables/__pycache__/_b_s_l_n.cpython-312.pyc    |   Bin [31m0[m -> [32m716[m bytes
+ .../tables/__pycache__/_c_i_d_g.cpython-312.pyc    |   Bin [31m0[m -> [32m1230[m bytes
+ .../tables/__pycache__/_c_m_a_p.cpython-312.pyc    |   Bin [31m0[m -> [32m60835[m bytes
+ .../tables/__pycache__/_c_v_a_r.cpython-312.pyc    |   Bin [31m0[m -> [32m5002[m bytes
+ .../tables/__pycache__/_c_v_t.cpython-312.pyc      |   Bin [31m0[m -> [32m3340[m bytes
+ .../tables/__pycache__/_f_e_a_t.cpython-312.pyc    |   Bin [31m0[m -> [32m802[m bytes
+ .../tables/__pycache__/_f_p_g_m.cpython-312.pyc    |   Bin [31m0[m -> [32m2815[m bytes
+ .../tables/__pycache__/_f_v_a_r.cpython-312.pyc    |   Bin [31m0[m -> [32m13439[m bytes
+ .../tables/__pycache__/_g_a_s_p.cpython-312.pyc    |   Bin [31m0[m -> [32m3262[m bytes
+ .../tables/__pycache__/_g_c_i_d.cpython-312.pyc    |   Bin [31m0[m -> [32m610[m bytes
+ .../tables/__pycache__/_g_l_y_f.cpython-312.pyc    |   Bin [31m0[m -> [32m95165[m bytes
+ .../tables/__pycache__/_g_v_a_r.cpython-312.pyc    |   Bin [31m0[m -> [32m14307[m bytes
+ .../tables/__pycache__/_h_d_m_x.cpython-312.pyc    |   Bin [31m0[m -> [32m7303[m bytes
+ .../tables/__pycache__/_h_e_a_d.cpython-312.pyc    |   Bin [31m0[m -> [32m5463[m bytes
+ .../tables/__pycache__/_h_h_e_a.cpython-312.pyc    |   Bin [31m0[m -> [32m6437[m bytes
+ .../tables/__pycache__/_h_m_t_x.cpython-312.pyc    |   Bin [31m0[m -> [32m7361[m bytes
+ .../tables/__pycache__/_k_e_r_n.cpython-312.pyc    |   Bin [31m0[m -> [32m13892[m bytes
+ .../tables/__pycache__/_l_c_a_r.cpython-312.pyc    |   Bin [31m0[m -> [32m723[m bytes
+ .../tables/__pycache__/_l_o_c_a.cpython-312.pyc    |   Bin [31m0[m -> [32m4087[m bytes
+ .../tables/__pycache__/_l_t_a_g.cpython-312.pyc    |   Bin [31m0[m -> [32m4472[m bytes
+ .../tables/__pycache__/_m_a_x_p.cpython-312.pyc    |   Bin [31m0[m -> [32m6549[m bytes
+ .../tables/__pycache__/_m_e_t_a.cpython-312.pyc    |   Bin [31m0[m -> [32m5452[m bytes
+ .../tables/__pycache__/_m_o_r_t.cpython-312.pyc    |   Bin [31m0[m -> [32m738[m bytes
+ .../tables/__pycache__/_m_o_r_x.cpython-312.pyc    |   Bin [31m0[m -> [32m799[m bytes
+ .../tables/__pycache__/_n_a_m_e.cpython-312.pyc    |   Bin [31m0[m -> [32m46711[m bytes
+ .../tables/__pycache__/_o_p_b_d.cpython-312.pyc    |   Bin [31m0[m -> [32m699[m bytes
+ .../tables/__pycache__/_p_o_s_t.cpython-312.pyc    |   Bin [31m0[m -> [32m14498[m bytes
+ .../tables/__pycache__/_p_r_e_p.cpython-312.pyc    |   Bin [31m0[m -> [32m811[m bytes
+ .../tables/__pycache__/_p_r_o_p.cpython-312.pyc    |   Bin [31m0[m -> [32m675[m bytes
+ .../tables/__pycache__/_s_b_i_x.cpython-312.pyc    |   Bin [31m0[m -> [32m6236[m bytes
+ .../tables/__pycache__/_t_r_a_k.cpython-312.pyc    |   Bin [31m0[m -> [32m15571[m bytes
+ .../tables/__pycache__/_v_h_e_a.cpython-312.pyc    |   Bin [31m0[m -> [32m5922[m bytes
+ .../tables/__pycache__/_v_m_t_x.cpython-312.pyc    |   Bin [31m0[m -> [32m903[m bytes
+ .../tables/__pycache__/asciiTable.cpython-312.pyc  |   Bin [31m0[m -> [32m1490[m bytes
+ .../tables/__pycache__/grUtils.cpython-312.pyc     |   Bin [31m0[m -> [32m4225[m bytes
+ .../tables/__pycache__/otBase.cpython-312.pyc      |   Bin [31m0[m -> [32m63291[m bytes
+ .../__pycache__/otConverters.cpython-312.pyc       |   Bin [31m0[m -> [32m102385[m bytes
+ .../tables/__pycache__/otData.cpython-312.pyc      |   Bin [31m0[m -> [32m84461[m bytes
+ .../tables/__pycache__/otTables.cpython-312.pyc    |   Bin [31m0[m -> [32m119242[m bytes
+ .../tables/__pycache__/otTraverse.cpython-312.pyc  |   Bin [31m0[m -> [32m6499[m bytes
+ .../tables/__pycache__/sbixGlyph.cpython-312.pyc   |   Bin [31m0[m -> [32m6480[m bytes
+ .../tables/__pycache__/sbixStrike.cpython-312.pyc  |   Bin [31m0[m -> [32m6885[m bytes
+ .../tables/__pycache__/ttProgram.cpython-312.pyc   |   Bin [31m0[m -> [32m23975[m bytes
+ .../fontTools/ttLib/tables/_a_n_k_r.py             |    15 [32m+[m
+ .../fontTools/ttLib/tables/_a_v_a_r.py             |   191 [32m+[m
+ .../fontTools/ttLib/tables/_b_s_l_n.py             |    15 [32m+[m
+ .../fontTools/ttLib/tables/_c_i_d_g.py             |    24 [32m+[m
+ .../fontTools/ttLib/tables/_c_m_a_p.py             |  1591 [32m+[m
+ .../fontTools/ttLib/tables/_c_v_a_r.py             |    94 [32m+[m
+ .../site-packages/fontTools/ttLib/tables/_c_v_t.py |    56 [32m+[m
+ .../fontTools/ttLib/tables/_f_e_a_t.py             |    15 [32m+[m
+ .../fontTools/ttLib/tables/_f_p_g_m.py             |    62 [32m+[m
+ .../fontTools/ttLib/tables/_f_v_a_r.py             |   261 [32m+[m
+ .../fontTools/ttLib/tables/_g_a_s_p.py             |    63 [32m+[m
+ .../fontTools/ttLib/tables/_g_c_i_d.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/_g_l_y_f.py             |  2311 [32m+[m
+ .../fontTools/ttLib/tables/_g_v_a_r.py             |   337 [32m+[m
+ .../fontTools/ttLib/tables/_h_d_m_x.py             |   127 [32m+[m
+ .../fontTools/ttLib/tables/_h_e_a_d.py             |   130 [32m+[m
+ .../fontTools/ttLib/tables/_h_h_e_a.py             |   147 [32m+[m
+ .../fontTools/ttLib/tables/_h_m_t_x.py             |   160 [32m+[m
+ .../fontTools/ttLib/tables/_k_e_r_n.py             |   289 [32m+[m
+ .../fontTools/ttLib/tables/_l_c_a_r.py             |    13 [32m+[m
+ .../fontTools/ttLib/tables/_l_o_c_a.py             |    70 [32m+[m
+ .../fontTools/ttLib/tables/_l_t_a_g.py             |    72 [32m+[m
+ .../fontTools/ttLib/tables/_m_a_x_p.py             |   147 [32m+[m
+ .../fontTools/ttLib/tables/_m_e_t_a.py             |   112 [32m+[m
+ .../fontTools/ttLib/tables/_m_o_r_t.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/_m_o_r_x.py             |    15 [32m+[m
+ .../fontTools/ttLib/tables/_n_a_m_e.py             |  1237 [32m+[m
+ .../fontTools/ttLib/tables/_o_p_b_d.py             |    14 [32m+[m
+ .../fontTools/ttLib/tables/_p_o_s_t.py             |   319 [32m+[m
+ .../fontTools/ttLib/tables/_p_r_e_p.py             |    16 [32m+[m
+ .../fontTools/ttLib/tables/_p_r_o_p.py             |    12 [32m+[m
+ .../fontTools/ttLib/tables/_s_b_i_x.py             |   129 [32m+[m
+ .../fontTools/ttLib/tables/_t_r_a_k.py             |   332 [32m+[m
+ .../fontTools/ttLib/tables/_v_h_e_a.py             |   139 [32m+[m
+ .../fontTools/ttLib/tables/_v_m_t_x.py             |    19 [32m+[m
+ .../fontTools/ttLib/tables/asciiTable.py           |    20 [32m+[m
+ .../fontTools/ttLib/tables/grUtils.py              |    92 [32m+[m
+ .../site-packages/fontTools/ttLib/tables/otBase.py |  1464 [32m+[m
+ .../fontTools/ttLib/tables/otConverters.py         |  2068 [32m+[m
+ .../site-packages/fontTools/ttLib/tables/otData.py |  6400 [32m++[m
+ .../fontTools/ttLib/tables/otTables.py             |  2703 [32m+[m
+ .../fontTools/ttLib/tables/otTraverse.py           |   163 [32m+[m
+ .../fontTools/ttLib/tables/sbixGlyph.py            |   149 [32m+[m
+ .../fontTools/ttLi

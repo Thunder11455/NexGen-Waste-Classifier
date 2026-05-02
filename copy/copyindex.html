@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NexGen Classifier Model</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-start:#1e293b;
+      --bg-end:#0f766e;
+      --accent:#facc15;
+      --accent-2:#fde047;
+      --text-light:#fefce8;
+      --text-dark:#1a1a1a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', sans-serif;
+      color:var(--text-light);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+      overflow-x:hidden;
+    }
+    header{
+      position:absolute;
+      top:10px;
+      left:10px;
+      z-index:10;
+    }
+    header img{
+      height:70px;
+    }
+    .hero{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      position:relative;
+    }
+    .title{
+      font-weight:900;
+      font-size:clamp(2.6rem, 8vw + .5rem, 6rem);
+      margin:0.5rem 0;
+      background: linear-gradient(90deg, #fff, var(--accent-2), #fff);
+      -webkit-background-clip: text;
+      background-clip:text;
+      color:transparent;
+      animation: glitter 1.2s infinite linear;
+      display:inline-block;
+      background-size:200% auto;
+    }
+    @keyframes glitter{
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+    .title span{
+      display:inline-block;
+      transition: transform 0.2s ease;
+    }
+    .title span:hover{
+      animation: bounceTitle 0.6s;
+    }
+    @keyframes bounceTitle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .button-group{
+      margin-top:20px;
+    }
+    .btn{
+      padding:0.9rem 1.5rem;
+      font-size:1.1rem;
+      font-weight:700;
+      border:none;
+      border-radius:12px;
+      background:var(--accent);
+      color:var(--text-dark);
+      cursor:pointer;
+      animation: glow 2s infinite ease-in-out;
+      transition:background 0.3s ease, transform 0.2s ease;
+      text-decoration:none;
+      display:inline-block;
+    }
+    .btn:hover{
+      background:var(--accent-2);
+      transform:scale(1.08);
+    }
+    @keyframes glow {
+      0% { box-shadow: 0 0 5px var(--accent), 0 0 15px var(--accent), 0 0 25px var(--accent); }
+      50% { box-shadow: 0 0 20px var(--accent-2), 0 0 35px var(--accent-2), 0 0 50px var(--accent-2); }
+      100% { box-shadow: 0 0 5px var(--accent), 0 0 15px var(--accent), 0 0 25px var(--accent); }
+    }
+    section.description{
+      background:#fefce8;
+      color:#1e293b;
+      padding:60px 20px;
+      text-align:center;
+    }
+    .description h2{
+      font-size:2.2rem;
+      font-weight:800;
+      margin-bottom:1rem;
+      color:#0f766e;
+    }
+    .description p{
+      max-width:800px;
+      margin:0 auto 1.5rem;
+      font-size:1.1rem;
+      line-height:1.6;
+    }
+    .features{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap:30px;
+      margin-top:40px;
+    }
+    .feature{
+      background:#ffffff;
+      color:#1e293b;
+      padding:30px 20px;
+      border-radius:16px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.1);
+      transition:transform 0.3s ease;
+    }
+    .feature:hover{
+      transform:translateY(-8px);
+    }
+    .feature svg{
+      width:50px;
+      height:50px;
+      margin-bottom:15px;
+      fill:#0f766e;
+      transition: transform 0.4s ease;
+    }
+    .feature:hover svg{
+      animation: bounce 0.6s;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .feature h3{
+      font-size:1.4rem;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+    .feature p{
+      font-size:1rem;
+      line-height:1.5;
+    }
+
+    /* Fullscreen overlay */
+    #overlay {
+      display: none; /* hidden by default */
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .overlay-content h2 {
+      color: #fde047;
+      font-size: 2rem;
+      text-align: center;
+      padding: 30px 50px;
+      background: #1e293b;
+      border-radius: 15px;
+      animation: popIn 0.6s ease forwards;
+    }
+
+    /* Pop-in animation */
+    @keyframes popIn {
+      0% { transform: scale(0); opacity: 0; }
+      70% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="SuranaCollegeAutonomous-Kengeri-logo-Horizontal-01.png" alt="Surana College Logo">
+  </header>
+  <main class="hero">
+    <h1 class="title" id="site-title">
+      <span>N</span><span>e</span><span>x</span><span>G</span><span>e</span><span>n</span> 
+      <span>C</span><span>l</span><span>a</span><span>s</span><span>s</span><span>i</span><span>f</span><span>i</span><span>e</span><span>r</span> 
+      <span>M</span><span>o</span><span>d</span><span>e</span><span>l</span>
+    </h1>
+    <div class="button-group">
+      <a href="#" class="btn" id="start-btn">Start Classifying</a>
+    </div>
+  </main>
+
+  <!-- Fullscreen overlay message -->
+  <div id="overlay">
+    <div class="overlay-content">
+      <h2>Classifier started! Check your console for output.</h2>
+    </div>
+  </div>
+
+  <section id="description" class="description">
+    <h2>About the Waste Classifier</h2>
+    <p>
+      The <strong>NexGen Waste Classifier</strong> is designed to make waste management smarter and more sustainable.
+      Using advanced machine learning models, it classifies everyday waste into categories such as recyclable, organic, and landfill.
+      This helps reduce contamination in recycling streams, encourages responsible disposal habits, and supports cleaner, greener communities.
+    </p>
+    <p>
+      Key features include real-time classification, high accuracy on diverse waste items, and an easy-to-use interface suitable for students, households, and municipalities.
+      The project is a step towards integrating AI in environmental conservation and creating awareness about sustainable waste practices.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l4 7h-8l4-7zm0 20l-4-7h8l-4 7zm-10-10l7-4v8l-7-4zm20 0l-7 4v-8l7 4z"/></svg>
+        <h3>Recyclable</h3>
+        <p>Classify materials like plastic, paper, and glass for recycling, helping reduce environmental impact.</p>
+      </div>
+      <div class="feature">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        <h3>Non-Recyclable</h3>
+        <p>Identify waste that cannot be recycled, ensuring it is directed to the right disposal streams.</p>
+      </div>
+      <div class="feature">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v12H3V6zm5 2v8h2V8H8zm6 0v8h2V8h-2z"/></svg>
+        <h3>E-Waste</h3>
+        <p>Detect electronic waste items like batteries and devices, ensuring safe and eco-friendly handling.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const btn = document.getElementById('start-btn');
+    const overlay = document.getElementById('overlay');
+
+    btn.addEventListener('click', async (e) => {
+      e.preventDefault(); // prevent default link behavior
+
+      // Show overlay
+      overlay.style.display = 'flex';
+
+      // Call Flask backend
+      try {
+        await fetch('/start');
+      } catch (err) {
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>

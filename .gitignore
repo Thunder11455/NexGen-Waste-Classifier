@@ -1,0 +1,17 @@
+# Virtual environment
+live_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML files
+*.pth
+*.h5
+*.pkl
+*.zip
+
+# IDE
+.vscode/
